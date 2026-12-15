@@ -1,0 +1,105 @@
+sections
+0880 - 110a : DATA, code
+110a - 118f : DATA, data
+118f - 1cc8 : BSS, bss
+1cc8 - 9000 : HEAP, heap
+9000 - a000 : STACK, stack
+00f7 - 00f7 : ZEROPAGE, zeropage
+0801 - 0853 : DATA, startup
+a000 - a000 : SSTACK, sstack
+a000 - a000 : SSTACK, video_init@stack
+a000 - a000 : SSTACK, spawn_piece@stack
+a000 - a000 : SSTACK, reset_game@stack
+a000 - a000 : SSTACK, render_frame@stack
+a000 - a000 : SSTACK, check_collision@stack
+a000 - a000 : SSTACK, sfx_play@stack
+a000 - a000 : SSTACK, lock_piece@stack
+a000 - a000 : SSTACK, clear_lines@stack
+a000 - a000 : SSTACK, main@stack
+
+regions
+00f7 - 00ff : 0000, 0000, zeropage
+0801 - 0880 : 0853, 0052, startup
+0880 - 9000 : 118f, 1448, main
+
+objects
+00f7 - 00f7 : ZeroStart, START:zeropage
+00f7 - 00f7 : ZeroEnd, END:zeropage
+0801 - 0853 : startup, NATIVE_CODE:startup
+0880 - 0aa7 : main, NATIVE_CODE:code
+0aa7 - 0be3 : video_init, NATIVE_CODE:code
+0be3 - 0c05 : reset_game, NATIVE_CODE:code
+0c05 - 0c6c : spawn_piece, NATIVE_CODE:code
+0c6c - 0e10 : render_frame, NATIVE_CODE:code
+0e10 - 0e1a : check_collision@proxy, NATIVE_CODE:code
+0e1a - 0e8b : check_collision, NATIVE_CODE:code
+0e8b - 0f8d : sfx_play, NATIVE_CODE:code
+0f8d - 0ffe : lock_piece, NATIVE_CODE:code
+0ffe - 1072 : clear_lines, NATIVE_CODE:code
+1072 - 10fd : divmod, NATIVE_CODE:code
+10fd - 110a : check_collision@proxy, NATIVE_CODE:code
+110a - 110b : spentry, DATA:data
+110b - 110d : score, DATA:data
+110d - 110f : rng_state, DATA:data
+110f - 1117 : PIECE_COLORS, DATA:data
+1117 - 114f : PIECES, DATA:data
+114f - 1150 : nfx_timer, DATA:data
+1150 - 1151 : sfx_active, DATA:data
+1151 - 1152 : sfx_timer, DATA:data
+1152 - 1154 : sfx_freq, DATA:data
+1154 - 1156 : sfx_slide, DATA:data
+1156 - 1157 : sfx_wave, DATA:data
+1157 - 118f : bitshift, DATA:data
+118f - 118f : BSSStart, START:bss
+118f - 1577 : last_ch, DATA:bss
+1577 - 195f : last_col, DATA:bss
+195f - 1960 : cur_type, DATA:bss
+1960 - 1961 : cur_rot, DATA:bss
+1961 - 1962 : cur_x, DATA:bss
+1962 - 1963 : cur_y, DATA:bss
+1a00 - 1ac8 : board, DATA:bss
+1b00 - 1bc8 : comp_ch, DATA:bss
+1c00 - 1cc8 : comp_col, DATA:bss
+1cc8 - 1cc8 : BSSEnd, END:bss
+a000 - a000 : StackEnd, END:stack
+
+objects by size
+118f (03e8) : last_ch, DATA:bss
+1577 (03e8) : last_col, DATA:bss
+0880 (0227) : main, NATIVE_CODE:code
+0c6c (01a4) : render_frame, NATIVE_CODE:code
+0aa7 (013c) : video_init, NATIVE_CODE:code
+0e8b (0102) : sfx_play, NATIVE_CODE:code
+1a00 (00c8) : board, DATA:bss
+1b00 (00c8) : comp_ch, DATA:bss
+1c00 (00c8) : comp_col, DATA:bss
+1072 (008b) : divmod, NATIVE_CODE:code
+0ffe (0074) : clear_lines, NATIVE_CODE:code
+0e1a (0071) : check_collision, NATIVE_CODE:code
+0f8d (0071) : lock_piece, NATIVE_CODE:code
+0c05 (0067) : spawn_piece, NATIVE_CODE:code
+0801 (0052) : startup, NATIVE_CODE:startup
+1117 (0038) : PIECES, DATA:data
+1157 (0038) : bitshift, DATA:data
+0be3 (0022) : reset_game, NATIVE_CODE:code
+10fd (000d) : check_collision@proxy, NATIVE_CODE:code
+0e10 (000a) : check_collision@proxy, NATIVE_CODE:code
+110f (0008) : PIECE_COLORS, DATA:data
+110b (0002) : score, DATA:data
+110d (0002) : rng_state, DATA:data
+1152 (0002) : sfx_freq, DATA:data
+1154 (0002) : sfx_slide, DATA:data
+110a (0001) : spentry, DATA:data
+114f (0001) : nfx_timer, DATA:data
+1150 (0001) : sfx_active, DATA:data
+1151 (0001) : sfx_timer, DATA:data
+1156 (0001) : sfx_wave, DATA:data
+195f (0001) : cur_type, DATA:bss
+1960 (0001) : cur_rot, DATA:bss
+1961 (0001) : cur_x, DATA:bss
+1962 (0001) : cur_y, DATA:bss
+00f7 (0000) : ZeroStart, START:zeropage
+00f7 (0000) : ZeroEnd, END:zeropage
+118f (0000) : BSSStart, START:bss
+1cc8 (0000) : BSSEnd, END:bss
+a000 (0000) : StackEnd, END:stack
