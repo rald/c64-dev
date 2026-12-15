@@ -44,6 +44,8 @@
 #define KEY_D_MASK 0x04
 #define KEY_W_ROW  1
 #define KEY_W_MASK 0x02
+#define KEY_R_ROW  2
+#define KEY_R_MASK 0x02
 
 // SID voice control register bitmasks
 #define CTRL_GATE  0x01
@@ -386,31 +388,6 @@ int key_down(char row, char col_mask) {
     return pressed;
 }
 
-// Scan all 8 C64 keyboard matrix rows; returns 1 if any key is held
-int poll_any_key(void) {
-    char old_ddra = cia1.ddra;
-    char old_ddrb = cia1.ddrb;
-    char old_pra  = cia1.pra;
-
-    cia1.ddra = 0xff;
-    cia1.ddrb = 0x00;
-
-    int pressed = 0;
-    for (int row = 0; row < 8; row++) {
-        cia1.pra = (char)~(1 << row);
-        if (cia1.prb != 0xff) {
-            pressed = 1;
-            break;
-        }
-    }
-
-    cia1.pra  = old_pra;
-    cia1.ddra = old_ddra;
-    cia1.ddrb = old_ddrb;
-
-    return pressed;
-}
-
 void wait_vblank(void) {
     while (vic.raster != 250) {}
     while (vic.raster == 250) {}
@@ -541,7 +518,7 @@ int main(void) {
 
         int won = (bricks_left == 0);
         print_str(FIELD_X + 5, 11, won ? "YOU WIN!" : "GAME OVER", VCOL_YELLOW);
-        print_str(FIELD_X + 3, 13, "PRESS ANY KEY", VCOL_WHITE);
+        print_str(FIELD_X + 1, 13, "PRESS R TO RESTART", VCOL_WHITE);
 
         if (won) {
             play_win_music();
@@ -553,7 +530,7 @@ int main(void) {
             wait_vblank();
             music_tick();
 
-            if (poll_any_key()) {
+            if (key_down(KEY_R_ROW, KEY_R_MASK)) {
                 break;
             }
         }
