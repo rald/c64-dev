@@ -1,0 +1,130 @@
+sections
+0880 - 10e1 : DATA, code
+10e1 - 11b8 : DATA, data
+11b8 - 11ea : BSS, bss
+11f0 - 9000 : HEAP, heap
+9000 - 9ffc : STACK, stack
+00f7 - 00f7 : ZEROPAGE, zeropage
+0801 - 0853 : DATA, startup
+a000 - a000 : SSTACK, sstack
+a000 - a000 : SSTACK, init_sid@stack
+a000 - a000 : SSTACK, plot@stack
+a000 - a000 : SSTACK, draw_arena@stack
+a000 - a000 : SSTACK, init_bricks@stack
+a000 - a000 : SSTACK, init_sprites@stack
+a000 - a000 : SSTACK, set_sprite_pos@stack
+a000 - a000 : SSTACK, reset_ball@stack
+a000 - a000 : SSTACK, update_hud@stack
+a000 - a000 : SSTACK, wait_vblank@stack
+a000 - a000 : SSTACK, sfx_tick@stack
+a000 - a000 : SSTACK, sfx_paddle_hit@stack
+a000 - a000 : SSTACK, sfx_brick_hit@stack
+a000 - a000 : SSTACK, sfx_lose_life@stack
+9ffc - a000 : SSTACK, main@stack
+
+regions
+00f7 - 00ff : 0000, 0000, zeropage
+0801 - 0880 : 0853, 0052, startup
+0880 - 9000 : 11b8, 096a, main
+
+objects
+00f7 - 00f7 : ZeroEnd, END:zeropage
+00f7 - 00f7 : ZeroStart, START:zeropage
+0801 - 0853 : startup, NATIVE_CODE:startup
+0880 - 0bd1 : main, NATIVE_CODE:code
+0bd1 - 0c27 : init_sid, NATIVE_CODE:code
+0c27 - 0ccc : draw_arena, NATIVE_CODE:code
+0ccc - 0d3b : update_hud, NATIVE_CODE:code
+0d3b - 0d7c : plot, NATIVE_CODE:code
+0d7c - 0d82 : *, DATA:code
+0d82 - 0d88 : *, DATA:code
+0d88 - 0df5 : init_bricks, NATIVE_CODE:code
+0df5 - 0e31 : init_sprites, NATIVE_CODE:code
+0e31 - 0e6e : reset_ball, NATIVE_CODE:code
+0e6e - 0e96 : set_sprite_pos, NATIVE_CODE:code
+0e96 - 0ea3 : wait_vblank, NATIVE_CODE:code
+0ea3 - 0f38 : sfx_tick, NATIVE_CODE:code
+0f38 - 0f55 : sfx_paddle_hit, NATIVE_CODE:code
+0f55 - 0f7b : sfx_brick_hit, NATIVE_CODE:code
+0f7b - 0f9e : sfx_lose_life, NATIVE_CODE:code
+0f9e - 0fa7 : *, DATA:code
+0fa7 - 0fb1 : *, DATA:code
+0fb1 - 0fcc : divs16, NATIVE_CODE:code
+0fcc - 0fda : negaccu, NATIVE_CODE:code
+0fda - 0fe8 : negtmp, NATIVE_CODE:code
+0fe8 - 1073 : divmod, NATIVE_CODE:code
+1073 - 1092 : mods16, NATIVE_CODE:code
+10bc - 10ca : negtmpb, NATIVE_CODE:code
+10ca - 10d2 : __multab10L, DATA:code
+10d2 - 10e1 : set_sprite_pos@proxy, NATIVE_CODE:code
+10e1 - 10e2 : spentry, DATA:data
+10e2 - 10e7 : row_colors, DATA:data
+10e7 - 10e9 : score, DATA:bss
+10e9 - 10eb : lives, DATA:bss
+10eb - 10ed : sfx_paddle_frames, DATA:bss
+10ed - 10ef : sfx_brick_frames, DATA:bss
+10ef - 10f1 : sfx_lose_frames, DATA:bss
+10f1 - 10f3 : bricks_left, DATA:bss
+10f3 - 10f5 : paddle_x, DATA:bss
+10f5 - 10f7 : ball_x, DATA:bss
+10f7 - 10f9 : ball_y, DATA:bss
+10f9 - 10fb : ball_dx, DATA:bss
+10fb - 10fd : ball_dy, DATA:bss
+10fd - 10ff : lose_freq, DATA:bss
+1100 - 1140 : paddle_shape, DATA:data
+1140 - 1180 : ball_shape, DATA:data
+1180 - 11b8 : bitshift, DATA:data
+11b8 - 11b8 : BSSStart, START:bss
+11b8 - 11ea : bricks, DATA:bss
+11ea - 11ea : BSSEnd, END:bss
+9ffc - a000 : main@stack, BSS:main@stack
+9ffc - 9ffc : StackEnd, END:stack
+
+objects by size
+0880 (0351) : main, NATIVE_CODE:code
+0c27 (00a5) : draw_arena, NATIVE_CODE:code
+0ea3 (0095) : sfx_tick, NATIVE_CODE:code
+0fe8 (008b) : divmod, NATIVE_CODE:code
+0ccc (006f) : update_hud, NATIVE_CODE:code
+0d88 (006d) : init_bricks, NATIVE_CODE:code
+0bd1 (0056) : init_sid, NATIVE_CODE:code
+0801 (0052) : startup, NATIVE_CODE:startup
+0d3b (0041) : plot, NATIVE_CODE:code
+1100 (0040) : paddle_shape, DATA:data
+1140 (0040) : ball_shape, DATA:data
+0e31 (003d) : reset_ball, NATIVE_CODE:code
+0df5 (003c) : init_sprites, NATIVE_CODE:code
+1180 (0038) : bitshift, DATA:data
+11b8 (0032) : bricks, DATA:bss
+0e6e (0028) : set_sprite_pos, NATIVE_CODE:code
+0f55 (0026) : sfx_brick_hit, NATIVE_CODE:code
+0f7b (0023) : sfx_lose_life, NATIVE_CODE:code
+1073 (001f) : mods16, NATIVE_CODE:code
+0f38 (001d) : sfx_paddle_hit, NATIVE_CODE:code
+0fb1 (001b) : divs16, NATIVE_CODE:code
+10d2 (000f) : set_sprite_pos@proxy, NATIVE_CODE:code
+0fcc (000e) : negaccu, NATIVE_CODE:code
+0fda (000e) : negtmp, NATIVE_CODE:code
+10bc (000e) : negtmpb, NATIVE_CODE:code
+0e96 (000d) : wait_vblank, NATIVE_CODE:code
+10ca (0008) : __multab10L, DATA:code
+10e2 (0005) : row_colors, DATA:data
+9ffc (0004) : main@stack, BSS:main@stack
+10e7 (0002) : score, DATA:bss
+10e9 (0002) : lives, DATA:bss
+10eb (0002) : sfx_paddle_frames, DATA:bss
+10ed (0002) : sfx_brick_frames, DATA:bss
+10ef (0002) : sfx_lose_frames, DATA:bss
+10f1 (0002) : bricks_left, DATA:bss
+10f3 (0002) : paddle_x, DATA:bss
+10f5 (0002) : ball_x, DATA:bss
+10f7 (0002) : ball_y, DATA:bss
+10f9 (0002) : ball_dx, DATA:bss
+10fb (0002) : ball_dy, DATA:bss
+10fd (0002) : lose_freq, DATA:bss
+10e1 (0001) : spentry, DATA:data
+00f7 (0000) : ZeroEnd, END:zeropage
+00f7 (0000) : ZeroStart, START:zeropage
+11b8 (0000) : BSSStart, START:bss
+11ea (0000) : BSSEnd, END:bss
+9ffc (0000) : StackEnd, END:stack

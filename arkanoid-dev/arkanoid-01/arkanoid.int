@@ -1,0 +1,522 @@
+--------------------------------------------------------------------
+main: C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c:182
+$00 R0(I), $06 R1(I), $08 R2(I), $0a R3(I), $0c R4(I), $0e R5(I), $10 R6(I), $00 R7(C), 
+L0: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 183)		STOREA1		<-	V(-1 '')+53280 , CC:0	{V}
+0001 ( 184)		STOREA1		<-	V(-1 '')+53281 , CC:0	{V}
+0002 ( 186)		STOREG2		<-	V(6 'score')+0 , CI:0	{}
+0003 ( 187)		STOREG2		<-	V(7 'lives')+0 , CI:3	{}
+0004 ( 189)		CALLN		<-	V(1 'draw_arena')+0 	{}
+0005 ( 190)		CALLN		<-	V(3 'init_bricks')+0 	{}
+0006 ( 191)		CALLN		<-	V(4 'init_sprites')+0 	{}
+0007 ( 192)		CALLN		<-	V(5 'reset_ball')+0 	{}
+0008 ( 193)		CALLN		<-	V(7 'update_hud')+0 	{E}
+0009 ( 195)		JUMP		<-		{}
+		==> 2
+L2: <= D-1: (4) Head P407 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 195)		LOADG2	R4(I)[-32768..32767]	<-	V(7 'lives')+0 	{}
+0001 ( 195)		RELOP23	R0(B)[0..1]	<-	R4(I)[-32768..32767], CI:0	{}
+0002 ( 195)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 5
+		==> 4
+L5: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 195)		LOADG2	R0(I)[-32768..32767]	<-	V(11 'bricks_left')+0 	{}
+0001 ( 195)		RELOP23	R1(B)[0..1]	<-	R0(I)[-32768..32767], CI:0	{}
+0002 ( 195)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 7
+		==> 4
+L7: <= D-1: (2) Head P404 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 178)		LOADA1	R1(C)[0..255]	<-	V(-1 '')+53266 	{V}
+0001 ( 178)		RELOP20	R1(B)[0..1]	<-	R1(CF)[0..255], CC:250	{}
+0002 ( 178)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 7
+		==> 10
+L10: <= D-1: (2) Head P403 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 179)		LOADA1	R1(C)[0..255]	<-	V(-1 '')+53266 	{V}
+0001 ( 179)		RELOP19	R1(B)[0..1]	<-	R1(CF)[0..255], CC:250	{}
+0002 ( 179)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 10
+		==> 6
+L6: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 174)		LOADA1	R1(C)[0..255]	<-	V(-1 '')+56320 	{V}
+0001 ( 174)		CONV37	R1(I)[0..255]	<-	R1(CF)[0..255]	{}
+0002 ( 174)		UNOP15	R1(I)	<-	R1(IF)[0..255]	{}
+0003 ( 200)		CONV37	R1(I)[0..255]	<-	R1(CF)	{}
+0004 ( 200)		BINOP9	R2(I)[0..4]	<-	R1(I)[0..255], CI:4	{}
+0005 ( 200)		RELOP20	R2(B)[0..1]	<-	R2(IF)[0..4], CI:0	{}
+0006 ( 200)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 18
+		==> 199
+L18: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 200)		LOADG2	R2(I)[-32768..32767]	<-	V(18 'paddle_x')+0 	{}
+0001 ( 200)		RELOP23	R3(B)[0..1]	<-	R2(I)[-32768..32767], CI:104	{}
+0002 ( 200)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 15
+		==> 199
+L15: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 201)		BINOP1	R2(I)[104..32766]	<-	R2(IF)[105..32767], CI:-1	{}
+0001 ( 201)		STOREG2		<-	V(18 'paddle_x')+0 , R2(IF)[104..32766]	{}
+0002 ( 203)		JUMP		<-		{}
+		==> 199
+L199: <= D-1: (3)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 203)		BINOP9	R1(I)[0..8]	<-	R1(IF)[0..255], CI:8	{}
+0001 ( 203)		RELOP20	R1(B)[0..1]	<-	R1(IF)[0..8], CI:0	{}
+0002 ( 203)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 22
+		==> 21
+L22: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 203)		LOADG2	R1(I)[-32768..32767]	<-	V(18 'paddle_x')+0 	{}
+0001 ( 203)		RELOP24	R2(B)[0..1]	<-	R1(I)[-32768..32767], CI:216	{}
+0002 ( 203)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 19
+		==> 21
+L19: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 204)		BINOP1	R1(I)[-32767..216]	<-	R1(IF)[-32768..215], CI:1	{}
+0001 ( 204)		STOREG2		<-	V(18 'paddle_x')+0 , R1(IF)[-32767..216]	{}
+0002 ( 203)		JUMP		<-		{}
+		==> 21
+L21: <= D-1: (3)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 209)		LOADG2	R1(I)[-32768..32767]	<-	V(20 'ball_y')+0 	{}
+0001 ( 209)		LOADG2	R2(I)[-32768..32767]	<-	V(22 'ball_dy')+0 	{}
+0002 ( 209)		BINOP1	R5(I)	<-	R2(I)[-32768..32767], R1(IF)[-32768..32767]	{}
+0003 ( 208)		LOADG2	R1(I)[-32768..32767]	<-	V(21 'ball_dx')+0 	{}
+0004 ( 208)		BINOP16	R1(I)[-32768..65534]	<-	R1(IF)[-32768..32767], CI:1	{}
+0005 ( 208)		LOADG2	R3(I)[-32768..32767]	<-	V(19 'ball_x')+0 	{}
+0006 ( 208)		BINOP1	R3(I)	<-	R3(IF)[-32768..32767], R1(IF)[-32768..65534]	{}
+0007 ( 212)		RELOP24	R1(B)[0..1]	<-	R3(I), CI:104	{}
+0008 ( 212)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 23
+		==> 24
+L23: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 214)		STOREG2		<-	V(21 'ball_dx')+0 , CI:1	{}
+0001 ( 213)		CONST	R3(I)[104..104]	<-	CI:104	{}
+0002 ( 221)		JUMP		<-		{}
+		==> 202
+L202: <= D-1: (3)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 221)		RELOP24	R1(B)[0..1]	<-	R5(I), CI:58	{}
+0001 ( 221)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 29
+		==> 31
+L29: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 223)		STOREG2		<-	V(22 'ball_dy')+0 , CI:1	{}
+0001 ( 222)		CONST	R5(I)[58..58]	<-	CI:58	{}
+0002 ( 227)		JUMP		<-		{}
+		==> 34
+L34: <= D-1: (9)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 240)		BINOP2	R1(I)[12..32721]	<-	R5(I)[58..32767], CI:46	{}
+0001 ( 240)		BINOP17	R2(I)[1..4090]	<-	R1(IF)[12..32721], CI:3	{}
+0002 ( 242)		RELOP25	R1(B)[0..1]	<-	R2(I)[1..4090], CI:3	{}
+0003 ( 242)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 48
+		==> 47
+L48: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 242)		RELOP28	R1(B)[0..1]	<-	R2(I)[3..4090], CI:8	{}
+0001 ( 242)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 45
+		==> 47
+L45: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 239)		BINOP2	R1(I)[84..236]	<-	R3(I)[104..256], CI:20	{}
+0001 ( 239)		BINOP17	R1(I)[10..29]	<-	R1(IF)[84..236], CI:3	{}
+0002 ( 244)		BINOP2	R1(I)[0..19]	<-	R1(IF)[10..29], CI:10	{}
+0003 ( 244)		BINOP17	R6(I)[0..9]	<-	R1(IF)[0..19], CI:1	{}
+0004 ( 245)		BINOP3	R1(I)[30..70]	<-	R2(I)[3..7], CI:10	{}
+0005 ( 245)		BINOP1	R1(I)[30..79]	<-	R1(IF)[30..70], R6(I)[0..9]	{}
+0006 ( 245)		LEAG	R1(P)[0..49]	<-	V(12 'bricks' A)+-30 , R1(IF)[30..79]	{}
+0007 ( 245)		LOADI1	R7(C)[0..255]	<-	R1(P)+0 {V(12 'bricks' A)} [0..49]	{}
+0008 ( 245)		BRANCH		<-	R7(CF)[0..255]	{}
+		==> 49
+		==> 47
+L49: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 246)		STOREI1		<-	R1(PF)+0 {V(12 'bricks' A)} [0..49], CC:0	{}
+0001 ( 247)		BINOP1	R0(I)[0..32766]	<-	R0(IF)[1..32767], CI:-1	{}
+0002 ( 247)		STOREG2		<-	V(11 'bricks_left')+0 , R0(IF)[0..32766]	{}
+0003 ( 248)		LOADG2	R0(I)[-32768..32767]	<-	V(6 'score')+0 	{}
+0004 ( 248)		BINOP1	R0(I)[-32758..32777]	<-	R0(IF)[-32768..32767], CI:10	{}
+0005 ( 248)		STOREG2		<-	V(6 'score')+0 , R0(IF)[-32758..32777]	{}
+0006 ( 249)		CALLN		<-	V(7 'update_hud')+0 	{E}
+0007 ( 252)		STOREC2		<-	V(2 '')+0 , R2(I)[3..7]	{}
+0008 ( 252)		STOREC1		<-	V(4 '')+0 , CC:32	{}
+0009 ( 252)		STOREC1		<-	V(5 '')+0 , CC:0	{}
+000a ( 251)		BINOP16	R0(I)[0..18]	<-	R6(IF)[0..9], CI:1	{}
+000b ( 251)		BINOP1	R0(I)[10..28]	<-	R0(IF)[0..18], CI:10	{}
+000c ( 252)		STOREC2		<-	V(0 '')+0 , R0(I)[10..28]	{}
+000d ( 252)		CALLN		<-	V(2 'plot')+0 	{E}
+000e ( 253)		STOREC2		<-	V(2 '')+0 , R2(IF)[3..7]	{}
+000f ( 253)		STOREC1		<-	V(4 '')+0 , CC:32	{}
+0010 ( 253)		STOREC1		<-	V(5 '')+0 , CC:0	{}
+0011 ( 253)		BINOP1	R0(I)[11..29]	<-	R0(IF)[10..28], CI:1	{}
+0012 ( 253)		STOREC2		<-	V(0 '')+0 , R0(IF)[11..29]	{}
+0013 ( 253)		CALLN		<-	V(2 'plot')+0 	{E}
+0014 ( 255)		LOADG2	R0(I)[-32768..32767]	<-	V(22 'ball_dy')+0 	{}
+0015 ( 255)		UNOP11	R0(I)[-32767..32768]	<-	R0(IF)[-32768..32767]	{}
+0016 ( 255)		STOREG2		<-	V(22 'ball_dy')+0 , R0(IF)[-32767..32768]	{}
+0017 ( 245)		JUMP		<-		{}
+		==> 47
+L47: <= D-1: (4)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 259)		STOREG2		<-	V(19 'ball_x')+0 , R3(I)[104..256]	{}
+0001 ( 260)		STOREG2		<-	V(20 'ball_y')+0 , R5(I)[58..32767]	{}
+0002 ( 262)		STOREC1		<-	V(0 '')+0 , CC:0	{}
+0003 ( 262)		STOREC2		<-	V(3 '')+0 , CI:226	{}
+0004 ( 262)		LOADG2	R0(I)[-32768..32767]	<-	V(18 'paddle_x')+0 	{}
+0005 ( 262)		STOREC2		<-	V(1 '')+0 , R0(IF)[-32768..32767]	{}
+0006 ( 262)		CALLN		<-	V(6 'set_sprite_pos')+0 	{}
+0007 ( 263)		STOREC1		<-	V(0 '')+0 , CC:1	{}
+0008 ( 263)		STOREC2		<-	V(1 '')+0 , R3(IF)[104..256]	{}
+0009 ( 263)		STOREC2		<-	V(3 '')+0 , R5(I)[58..32767]	{}
+000a ( 263)		CALLN		<-	V(6 'set_sprite_pos')+0 	{}
+000b ( 266)		RELOP25	R0(B)[0..1]	<-	R5(IF)[58..32767], CI:242	{}
+000c ( 266)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 54
+		==> 2
+L54: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 267)		BINOP1	R4(I)[0..32766]	<-	R4(IF)[1..32767], CI:-1	{}
+0001 ( 267)		STOREG2		<-	V(7 'lives')+0 , R4(I)[0..32766]	{}
+0002 ( 268)		CALLN		<-	V(7 'update_hud')+0 	{E}
+0003 ( 269)		RELOP27	R0(B)[0..1]	<-	R4(IF)[0..32766], CI:0	{}
+0004 ( 269)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 57
+		==> 2
+L57: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 270)		CALLN		<-	V(5 'reset_ball')+0 	{}
+0001 ( 269)		JUMP		<-		{}
+		==> 2
+L31: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 227)		RELOP23	R1(B)[0..1]	<-	R2(IF)[-32768..32767], CI:0	{}
+0001 ( 227)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 38
+		==> 34
+L38: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 228)		RELOP25	R1(B)[0..1]	<-	R5(I)[58..32767], CI:218	{}
+0001 ( 228)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 37
+		==> 34
+L37: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 228)		BINOP1	R1(I)[226..32767]	<-	R5(I)[218..32759], CI:8	{}
+0001 ( 229)		RELOP26	R1(B)[0..1]	<-	R1(IF)[226..32767], CI:232	{}
+0002 ( 229)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 36
+		==> 34
+L36: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 230)		BINOP1	R1(I)[112..264]	<-	R3(I)[104..256], CI:8	{}
+0001 ( 230)		LOADG2	R2(I)[-32768..32767]	<-	V(18 'paddle_x')+0 	{}
+0002 ( 230)		RELOP21	R1(B)[0..1]	<-	R1(IF)[112..264], R2(I)[-32768..32767]	{}
+0003 ( 230)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 35
+		==> 34
+L35: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 231)		BINOP1	R2(I)[-32720..32815]	<-	R2(IF)[-32768..32767], CI:48	{}
+0001 ( 231)		RELOP22	R1(B)[0..1]	<-	R3(I)[104..256], R2(I)[-32720..32815]	{}
+0002 ( 231)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 32
+		==> 34
+L32: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 232)		STOREG2		<-	V(22 'ball_dy')+0 , CI:-1	{}
+0001 ( 233)		CONST	R5(I)[218..218]	<-	CI:218	{}
+0002 ( 234)		BINOP1	R2(I)[-32756..32779]	<-	R2(IF)[-32720..32815], CI:-36	{}
+0003 ( 234)		RELOP24	R1(B)[0..1]	<-	R3(I)[104..256], R2(I)[-32756..32779]	{}
+0004 ( 234)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 39
+		==> 40
+L39: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 234)		STOREG2		<-	V(21 'ball_dx')+0 , CI:-1	{}
+0001 ( 234)		JUMP		<-		{}
+		==> 34
+L40: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 235)		BINOP1	R2(I)[-32740..32795]	<-	R2(IF)[-32756..32779], CI:16	{}
+0001 ( 235)		RELOP23	R1(B)[0..1]	<-	R3(I)[104..256], R2(IF)[-32740..32795]	{}
+0002 ( 235)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 42
+		==> 34
+L42: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 235)		STOREG2		<-	V(21 'ball_dx')+0 , CI:1	{}
+0001 ( 235)		JUMP		<-		{}
+		==> 34
+L24: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 215)		RELOP27	R1(B)[0..1]	<-	R3(I)[104..32767], CI:256	{}
+0001 ( 215)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 26
+		==> 202
+L26: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 217)		STOREG2		<-	V(21 'ball_dx')+0 , CI:-1	{}
+0001 ( 216)		CONST	R3(I)[256..256]	<-	CI:256	{}
+0002 ( 221)		JUMP		<-		{}
+		==> 202
+L4: <= D-1: (2)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 275)		STOREA1		<-	V(-1 '')+53269 , CC:0	{V}
+0001 ( 277)		LOADG2	R0(I)[-32768..32767]	<-	V(11 'bricks_left')+0 	{}
+0002 ( 277)		RELOP19	R0(B)[0..1]	<-	R0(IF)[-32768..32767], CI:0	{}
+0003 ( 277)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 129
+		==> 130
+L129: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 277)		CONST	R1(P)[0..0]	<-	CG0(23:0 '')	{}
+0001 ( 278)		CONST	R2(I)[8..8]	<-	CI:8	{}
+0002 ( 278)		JUMP		<-		{}
+		==> 134
+L134: <= D-1: (2)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 279)		CONST	R3(I)[0..0]	<-	CI:0	{}
+0001 ( 280)		CONST	R4(I)[16..16]	<-	CI:16	{}
+0002 ( 280)		JUMP		<-		{}
+		==> 61
+L61: <= D-1: (2) Head P406 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 280)		STOREC2		<-	V(0 '')+0 , R4(I)[16..24]	{}
+0001 ( 280)		STOREC2		<-	V(2 '')+0 , CI:12	{}
+0002 ( 280)		STOREC1		<-	V(5 '')+0 , CC:7	{}
+0003 ( 280)		LEAI	R0(P)+0[0..8]	<-	R1(P)+0[0..0], R3(I)[0..8]	{}
+0004 ( 280)		LOADI1	R0(C)[0..255]	<-	R0(PF)+0[0..8]	{}
+0005 ( 280)		CONV37	R0(I)[0..255]	<-	R0(CF)[0..255]	{}
+0006 ( 280)		BINOP9	R0(I)[0..63]	<-	R0(IF)[0..255], CI:63	{}
+0007 ( 280)		STOREC1		<-	V(4 '')+0 , R0(CF)[0..63]	{}
+0008 ( 280)		CALLN		<-	V(2 'plot')+0 	{E}
+0009 ( 280)		BINOP1	R4(I)[17..25]	<-	R4(IF)[16..24], CI:1	{}
+000a ( 279)		BINOP1	R3(I)[1..9]	<-	R3(IF)[0..8], CI:1	{}
+000b ( 279)		RELOP28	R0(B)[0..1]	<-	R3(I)[1..9], R2(I)[8..9]	{}
+000c ( 279)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 61
+		==> 64
+L64: <= D-1: (2) Head P405 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 283)		JUMP		<-		{I}
+		==> 64
+L130: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 277)		CONST	R1(P)[0..0]	<-	CG0(24:0 '')	{}
+0001 ( 278)		CONST	R2(I)[9..9]	<-	CI:9	{}
+0002 ( 278)		JUMP		<-		{}
+		==> 134
+--------------------------------------------------------------------
+draw_arena: C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c:121
+$00 R0(I), $00 R1(I), $00 R2(I), 
+L0: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 122)		FILLA1000		<-	V(-1 '')+1024 , CC:32	{}
+0001 ( 123)		FILLA1000		<-	V(-1 '')+55296 , CC:1	{}
+0002 ( 125)		CONST	R0(I)[0..0]	<-	CI:0	{}
+0003 ( 126)		JUMP		<-		{}
+		==> 2
+L2: <= D-1: (2) Head P147 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 126)		STOREC2		<-	V(0 '')+0 , CI:9	{}
+0001 ( 126)		STOREC2		<-	V(2 '')+0 , R0(I)[0..24]	{}
+0002 ( 126)		STOREC1		<-	V(4 '')+0 , CC:102	{}
+0003 ( 126)		STOREC1		<-	V(5 '')+0 , CC:12	{}
+0004 ( 126)		CALLN		<-	V(2 'plot')+0 	{E}
+0005 ( 127)		STOREC2		<-	V(0 '')+0 , CI:30	{}
+0006 ( 127)		STOREC2		<-	V(2 '')+0 , R0(I)[0..24]	{}
+0007 ( 127)		STOREC1		<-	V(4 '')+0 , CC:102	{}
+0008 ( 127)		STOREC1		<-	V(5 '')+0 , CC:12	{}
+0009 ( 127)		CALLN		<-	V(2 'plot')+0 	{E}
+000a ( 125)		BINOP1	R0(I)[1..25]	<-	R0(IF)[0..24], CI:1	{}
+000b ( 125)		RELOP28	R1(B)[0..1]	<-	R0(I)[1..25], CI:25	{}
+000c ( 125)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 2
+		==> 4
+L4: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 129)		CONST	R0(I)[9..9]	<-	CI:9	{}
+0001 ( 130)		JUMP		<-		{}
+		==> 6
+L6: <= D-1: (2) Head P146 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 130)		STOREC2		<-	V(0 '')+0 , R0(I)[9..30]	{}
+0001 ( 130)		STOREC2		<-	V(2 '')+0 , CI:0	{}
+0002 ( 130)		STOREC1		<-	V(4 '')+0 , CC:102	{}
+0003 ( 130)		STOREC1		<-	V(5 '')+0 , CC:12	{}
+0004 ( 130)		CALLN		<-	V(2 'plot')+0 	{E}
+0005 ( 129)		BINOP1	R0(I)[10..31]	<-	R0(IF)[9..30], CI:1	{}
+0006 ( 129)		RELOP26	R1(B)[0..1]	<-	R0(I)[10..31], CI:30	{}
+0007 ( 129)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 6
+		==> 8
+L8: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 135)		CONST	R1(I)[0..0]	<-	CI:0	{}
+0001 ( 136)		CONST	R2(I)[2..2]	<-	CI:2	{}
+0002 ( 136)		JUMP		<-		{}
+		==> 10
+L10: <= D-1: (2) Head P145 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 136)		STOREC2		<-	V(0 '')+0 , R2(I)[2..6]	{}
+0001 ( 136)		STOREC2		<-	V(2 '')+0 , CI:3	{}
+0002 ( 136)		STOREC1		<-	V(5 '')+0 , CC:15	{}
+0003 ( 136)		LEAG	R0(P)[0..4]	<-	V(9 '')+0 , R1(I)[0..4]	{}
+0004 ( 136)		LOADI1	R0(C)[67..83]	<-	R0(PF)+0 {V(9 '')} [0..4]	{}
+0005 ( 136)		CONV37	R0(I)[67..83]	<-	R0(CF)[67..83]	{}
+0006 ( 136)		BINOP9	R0(I)[0..63]	<-	R0(IF)[67..83], CI:63	{}
+0007 ( 136)		STOREC1		<-	V(4 '')+0 , R0(CF)[0..63]	{}
+0008 ( 136)		CALLN		<-	V(2 'plot')+0 	{E}
+0009 ( 137)		STOREC2		<-	V(0 '')+0 , R2(I)[2..6]	{}
+000a ( 137)		STOREC2		<-	V(2 '')+0 , CI:7	{}
+000b ( 137)		STOREC1		<-	V(5 '')+0 , CC:15	{}
+000c ( 137)		LEAG	R0(P)[0..4]	<-	V(10 '')+0 , R1(I)[0..4]	{}
+000d ( 137)		LOADI1	R0(C)[69..86]	<-	R0(PF)+0 {V(10 '')} [0..4]	{}
+000e ( 137)		CONV37	R0(I)[69..86]	<-	R0(CF)[69..86]	{}
+000f ( 137)		BINOP9	R0(I)[0..63]	<-	R0(IF)[69..86], CI:63	{}
+0010 ( 137)		STOREC1		<-	V(4 '')+0 , R0(CF)[0..63]	{}
+0011 ( 137)		CALLN		<-	V(2 'plot')+0 	{E}
+0012 ( 136)		BINOP1	R2(I)[3..7]	<-	R2(IF)[2..6], CI:1	{}
+0013 ( 135)		BINOP1	R1(I)[1..5]	<-	R1(IF)[0..4], CI:1	{}
+0014 ( 135)		RELOP28	R0(B)[0..1]	<-	R1(I)[1..5], CI:5	{}
+0015 ( 135)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 10
+		==> 12
+L12: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 139)		RET		<-		{}
+--------------------------------------------------------------------
+plot: C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c:86
+$00 R0(I), $00 R1(I), 
+L0: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 (  87)		LOADZ2	R0(I)[-32768..32767]	<-	V(2 '')+0 	{S}
+0001 (  87)		BINOP3	R0(I)	<-	R0(IF)[-32768..32767], CI:40	{S}
+0002 (  87)		LOADZ2	R1(I)[-32768..32767]	<-	V(0 '')+0 	{S}
+0003 (  87)		BINOP1	R0(I)	<-	R1(IF)[-32768..32767], R0(IF)	{S}
+0004 (  88)		LEAA	R0(P)	<-	V(-1 '')+1024 , R0(IF)	{S}
+0005 (  88)		LOADZ1	R1(C)[0..255]	<-	V(4 '')+0 	{S}
+0006 (  88)		STOREI1		<-	R0(P)+0 {V(-1 'ABS')} , R1(CF)[0..255]	{}
+0007 (  89)		LEAI	R0(P)+0 {V(-1 'ABS')} 	<-	R0(PF)+0 {V(-1 'ABS')} , CI:54272	{S}
+0008 (  89)		LOADZ1	R1(C)[0..255]	<-	V(5 '')+0 	{S}
+0009 (  89)		STOREI1		<-	R0(PF)+0 {V(-1 'ABS')} , R1(CF)[0..255]	{}
+000a (  90)		RET		<-		{}
+--------------------------------------------------------------------
+init_bricks: C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c:150
+$00 R0(I), $00 R1(I), $01 R2(I), $02 R3(I), $00 R4(P), $03 R5(I), $04 R6(I), $05 R7(I), 
+L0: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 151)		STOREG2		<-	V(11 'bricks_left')+0 , CI:50	{}
+0001 ( 152)		CONST	R1(I)[0..0]	<-	CI:0	{}
+0002 ( 156)		CONST	R2(I)[3..3]	<-	CI:3	{I}
+0003 ( 154)		CONST	R3(I)[0..0]	<-	CI:0	{I}
+0004 ( 157)		JUMP		<-		{}
+		==> 2
+L2: <= D-1: (2) Head P98 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 157)		LEAG	R4(P)[0..4]	<-	V(13 'row_colors')+0 , R1(I)[0..4]	{I}
+0001 ( 153)		CONST	R5(I)[0..0]	<-	CI:0	{}
+0002 ( 158)		CONST	R6(I)[11..11]	<-	CI:11	{}
+0003 ( 155)		CONST	R7(I)[10..10]	<-	CI:10	{}
+0004 ( 157)		JUMP		<-		{}
+		==> 6
+L6: <= D-1: (2) Head P97 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 157)		STOREC2		<-	V(0 '')+0 , R7(I)[10..28]	{}
+0001 ( 157)		STOREC2		<-	V(2 '')+0 , R2(I)[3..7]	{}
+0002 ( 157)		STOREC1		<-	V(4 '')+0 , CC:160	{}
+0003 ( 154)		BINOP1	R0(I)[0..49]	<-	R3(I)[0..40], R5(I)[0..9]	{}
+0004 ( 154)		LEAG	R0(P)[0..49]	<-	V(12 'bricks' A)+0 , R0(IF)[0..49]	{}
+0005 ( 154)		STOREI1		<-	R0(PF)+0 {V(12 'bricks' A)} [0..49], CC:1	{}
+0006 ( 157)		LOADI1	R0(C)[2..14]	<-	R4(P)+0 {V(13 'row_colors')} [0..4]	{}
+0007 ( 157)		STOREC1		<-	V(5 '')+0 , R0(C)[2..14]	{}
+0008 ( 157)		CALLN		<-	V(2 'plot')+0 	{E}
+0009 ( 158)		STOREC2		<-	V(0 '')+0 , R6(I)[11..29]	{}
+000a ( 158)		STOREC2		<-	V(2 '')+0 , R2(I)[3..7]	{}
+000b ( 158)		STOREC1		<-	V(4 '')+0 , CC:160	{}
+000c ( 158)		STOREC1		<-	V(5 '')+0 , R0(CF)[2..14]	{}
+000d ( 158)		CALLN		<-	V(2 'plot')+0 	{E}
+000e ( 158)		BINOP1	R6(I)[13..31]	<-	CI:2, R6(IF)[11..29]	{}
+000f ( 155)		BINOP1	R7(I)[12..30]	<-	CI:2, R7(IF)[10..28]	{}
+0010 ( 153)		BINOP1	R5(I)[1..10]	<-	R5(IF)[0..9], CI:1	{}
+0011 ( 153)		RELOP28	R0(B)[0..1]	<-	R5(I)[1..10], CI:10	{}
+0012 ( 153)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 6
+		==> 3
+L3: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 156)		BINOP1	R2(I)[4..8]	<-	R2(IF)[3..7], CI:1	{}
+0001 ( 154)		BINOP1	R3(I)[10..50]	<-	R3(IF)[0..40], CI:10	{}
+0002 ( 152)		BINOP1	R1(I)[1..5]	<-	R1(IF)[0..4], CI:1	{}
+0003 ( 152)		RELOP28	R0(B)[0..1]	<-	R1(I)[1..5], CI:5	{}
+0004 ( 152)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 2
+		==> 4
+L4: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 161)		RET		<-		{}
+--------------------------------------------------------------------
+init_sprites: C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c:102
+
+L0: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 107)		STOREA1		<-	V(-1 '')+2040 , CC:128	{}
+0001 ( 108)		STOREA1		<-	V(-1 '')+2041 , CC:129	{}
+0002 ( 110)		STOREA1		<-	V(-1 '')+53287 , CC:3	{V}
+0003 ( 111)		STOREA1		<-	V(-1 '')+53288 , CC:1	{V}
+0004 ( 114)		STOREA1		<-	V(-1 '')+53277 , CC:1	{V}
+0005 ( 115)		STOREA1		<-	V(-1 '')+53271 , CC:0	{V}
+0006 ( 116)		STOREA1		<-	V(-1 '')+53275 , CC:0	{V}
+0007 ( 117)		STOREA1		<-	V(-1 '')+53276 , CC:0	{V}
+0008 ( 118)		STOREA1		<-	V(-1 '')+53269 , CC:3	{V}
+0009 ( 103)		COPY64:GA		<-	V(-1 '')+8192 , V(16 'paddle_shape')+0 	{}
+000a ( 104)		COPY64:GA		<-	V(-1 '')+8256 , V(17 'ball_shape')+0 	{}
+000b ( 119)		RET		<-		{}
+--------------------------------------------------------------------
+reset_ball: C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c:163
+
+L0: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 164)		STOREG2		<-	V(18 'paddle_x')+0 , CI:160	{}
+0001 ( 165)		STOREG2		<-	V(19 'ball_x')+0 , CI:180	{}
+0002 ( 166)		STOREG2		<-	V(20 'ball_y')+0 , CI:218	{}
+0003 ( 167)		STOREG2		<-	V(21 'ball_dx')+0 , CI:1	{}
+0004 ( 168)		STOREG2		<-	V(22 'ball_dy')+0 , CI:-1	{}
+0005 ( 169)		STOREC1		<-	V(0 '')+0 , CC:0	{}
+0006 ( 169)		STOREC2		<-	V(1 '')+0 , CI:160	{}
+0007 ( 169)		STOREC2		<-	V(3 '')+0 , CI:226	{}
+0008 ( 169)		CALLN		<-	V(6 'set_sprite_pos')+0 	{}
+0009 ( 170)		STOREC1		<-	V(0 '')+0 , CC:1	{}
+000a ( 170)		STOREC2		<-	V(1 '')+0 , CI:180	{}
+000b ( 170)		STOREC2		<-	V(3 '')+0 , CI:218	{}
+000c ( 170)		CALLN		<-	V(6 'set_sprite_pos')+0 	{}
+000d ( 171)		RET		<-		{}
+--------------------------------------------------------------------
+set_sprite_pos: C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c:92
+$00 R0(I), $00 R1(I), $00 R2(I), $00 R3(I), 
+L0: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 (  93)		LOADZ2	R0(I)[-32768..32767]	<-	V(1 '')+0 	{S}
+0001 (  93)		BINOP9	R1(I)[0..255]	<-	R0(I)[-32768..32767], CI:255	{S}
+0002 (  92)		LOADZ1	R2(C)[0..1]	<-	V(0 '')+0 	{S}
+0003 (  92)		CONV37	R2(I)[0..1]	<-	R2(CF)[0..1]	{S}
+0004 (  93)		BINOP16	R3(I)[0..2]	<-	R2(I)[0..1], CI:1	{S}
+0005 (  93)		LEAA	R3(P)[53248..53250]	<-	V(-1 '')+53248 , R3(IF)[0..2]	{S}
+0006 (  93)		STOREI1		<-	R3(P)+0 {V(-1 'ABS')} [53248..53250], R1(CF)[0..255]	{V}
+0007 (  94)		LOADZ2	R1(I)[-32768..32767]	<-	V(3 '')+0 	{S}
+0008 (  94)		STOREI1		<-	R3(PF)+1 {V(-1 'ABS')} [53248..53250], R1(CF)[-32768..32767]	{V}
+0009 (  96)		LOADA1	R1(C)[0..255]	<-	V(-1 '')+53264 	{}
+000a (  96)		CONV37	R1(I)[0..255]	<-	R1(CF)[0..255]	{}
+000b (  96)		BINOP16	R2(I)[1..2]	<-	CI:1, R2(IF)[0..1]	{S}
+000c (  95)		RELOP21	R0(B)[0..1]	<-	R0(IF)[-32768..32767], CI:256	{S}
+000d (  95)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 4
+		==> 5
+L4: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 (  96)		BINOP8	R0(I)[0..255]	<-	R2(IF)[1..2], R1(IF)[0..255]	{}
+0001 (  95)		JUMP		<-		{}
+		==> 6
+L6: <= D-1: (2)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 (  98)		STOREA1		<-	V(-1 '')+53264 , R0(CF)[0..255]	{}
+0001 (  92)		RET		<-		{}
+L5: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 (  98)		UNOP15	R2(I)	<-	R2(IF)[1..2]	{S}
+0001 (  98)		CONV37	R0(I)[0..255]	<-	R2(CF)	{S}
+0002 (  98)		BINOP9	R0(I)[0..255]	<-	R0(IF)[0..255], R1(IF)[0..255]	{}
+0003 (  95)		JUMP		<-		{}
+		==> 6
+--------------------------------------------------------------------
+update_hud: C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c:141
+$00 R0(I), $01 R1(I), $00 R2(I), 
+L0: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 143)		CONST	R0(I)[3..3]	<-	CI:3	{}
+0001 ( 142)		LOADG2	R1(I)[-32768..32767]	<-	V(6 'score')+0 	{}
+0002 ( 144)		JUMP		<-		{}
+		==> 2
+L2: <= D-1: (2) Head P49 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 144)		STOREC2		<-	V(2 '')+0 , CI:4	{}
+0001 ( 144)		STOREC1		<-	V(5 '')+0 , CC:1	{}
+0002 ( 144)		BINOP1	R2(I)[2..5]	<-	R0(IF)[0..3], CI:2	{}
+0003 ( 144)		STOREC2		<-	V(0 '')+0 , R2(I)[2..5]	{}
+0004 ( 144)		BINOP7	R0(I)	<-	R1(I), CI:10	{}
+0005 ( 144)		BINOP1	R0(I)	<-	R0(IF), CI:48	{}
+0006 ( 144)		STOREC1		<-	V(4 '')+0 , R0(CF)	{}
+0007 ( 144)		CALLN		<-	V(2 'plot')+0 	{E}
+0008 ( 143)		BINOP1	R0(I)[-1..2]	<-	R2(IF)[2..5], CI:-3	{}
+0009 ( 143)		RELOP21	R2(B)[0..1]	<-	R0(I)[-1..2], CI:0	{}
+000a ( 143)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 10
+		==> 4
+L10: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 145)		BINOP5	R1(I)	<-	R1(IF), CI:10	{}
+0001 ( 144)		JUMP		<-		{}
+		==> 2
+L4: <= D-1: (1)  P-1 C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c
+0000 ( 147)		STOREC2		<-	V(0 '')+0 , CI:4	{}
+0001 ( 147)		STOREC2		<-	V(2 '')+0 , CI:8	{}
+0002 ( 147)		STOREC1		<-	V(5 '')+0 , CC:1	{}
+0003 ( 147)		LOADG2	R0(I)[-32768..32767]	<-	V(7 'lives')+0 	{}
+0004 ( 147)		BINOP1	R0(I)[-32720..32815]	<-	R0(IF)[-32768..32767], CI:48	{}
+0005 ( 147)		STOREC1		<-	V(4 '')+0 , R0(CF)[-32720..32815]	{}
+0006 ( 147)		CALLN		<-	V(2 'plot')+0 	{E}
+0007 ( 148)		RET		<-		{}

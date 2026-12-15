@@ -1,0 +1,180 @@
+sections
+0880 - 147c : DATA, code
+147c - 1540 : DATA, data
+1540 - 15ab : BSS, bss
+15b0 - 9000 : HEAP, heap
+9000 - 9ffc : STACK, stack
+00f7 - 00f7 : ZEROPAGE, zeropage
+0801 - 0853 : DATA, startup
+a000 - a000 : SSTACK, sstack
+a000 - a000 : SSTACK, init_sid@stack
+a000 - a000 : SSTACK, plot@stack
+a000 - a000 : SSTACK, print_str@stack
+a000 - a000 : SSTACK, draw_arena@stack
+a000 - a000 : SSTACK, init_bricks@stack
+a000 - a000 : SSTACK, init_sprites@stack
+a000 - a000 : SSTACK, sync_docked_ball@stack
+a000 - a000 : SSTACK, set_sprite_pos@stack
+a000 - a000 : SSTACK, reset_ball@stack
+a000 - a000 : SSTACK, update_hud@stack
+a000 - a000 : SSTACK, wait_vblank@stack
+a000 - a000 : SSTACK, sfx_tick@stack
+a000 - a000 : SSTACK, key_down@stack
+a000 - a000 : SSTACK, sfx_paddle_hit@stack
+a000 - a000 : SSTACK, sfx_brick_hit@stack
+a000 - a000 : SSTACK, sfx_lose_life@stack
+a000 - a000 : SSTACK, start_note@stack
+a000 - a000 : SSTACK, play_win_music@stack
+a000 - a000 : SSTACK, play_gameover_music@stack
+a000 - a000 : SSTACK, music_tick@stack
+a000 - a000 : SSTACK, poll_any_key@stack
+a000 - a000 : SSTACK, silence_sid@stack
+9ffc - a000 : SSTACK, main@stack
+
+regions
+00f7 - 00ff : 0000, 0000, zeropage
+0801 - 0880 : 0853, 0052, startup
+0880 - 9000 : 1540, 0d2b, main
+
+objects
+00f7 - 00f7 : ZeroStart, START:zeropage
+00f7 - 00f7 : ZeroEnd, END:zeropage
+0801 - 0853 : startup, NATIVE_CODE:startup
+0880 - 0c9d : main, NATIVE_CODE:code
+0c9d - 0cf3 : init_sid, NATIVE_CODE:code
+0cf3 - 0d8a : draw_arena, NATIVE_CODE:code
+0d8a - 0dd3 : print_str, NATIVE_CODE:code
+0dd3 - 0e42 : update_hud, NATIVE_CODE:code
+0e42 - 0e83 : plot, NATIVE_CODE:code
+0e83 - 0e89 : *, DATA:code
+0e89 - 0e8f : *, DATA:code
+0e8f - 0efc : init_bricks, NATIVE_CODE:code
+0efc - 0f38 : init_sprites, NATIVE_CODE:code
+0f38 - 0f74 : reset_ball, NATIVE_CODE:code
+0f74 - 0f88 : set_sprite_pos@proxy, NATIVE_CODE:code
+0f88 - 0fb0 : set_sprite_pos, NATIVE_CODE:code
+0fb0 - 0fcc : sync_docked_ball, NATIVE_CODE:code
+0fcc - 0fd9 : wait_vblank, NATIVE_CODE:code
+0fd9 - 106e : sfx_tick, NATIVE_CODE:code
+106e - 10af : key_down, NATIVE_CODE:code
+10af - 10cc : sfx_paddle_hit, NATIVE_CODE:code
+10cc - 10f2 : sfx_brick_hit, NATIVE_CODE:code
+10f2 - 1115 : sfx_lose_life, NATIVE_CODE:code
+1115 - 111e : *, DATA:code
+111e - 1128 : *, DATA:code
+1128 - 1136 : *, DATA:code
+1136 - 11a6 : play_win_music, NATIVE_CODE:code
+11a6 - 11d4 : start_note, NATIVE_CODE:code
+11d4 - 1247 : play_gameover_music, NATIVE_CODE:code
+1247 - 12e1 : music_tick, NATIVE_CODE:code
+12e1 - 132a : poll_any_key, NATIVE_CODE:code
+132a - 1354 : silence_sid, NATIVE_CODE:code
+1354 - 136f : divs16, NATIVE_CODE:code
+136f - 137d : negaccu, NATIVE_CODE:code
+137d - 138b : negtmp, NATIVE_CODE:code
+138b - 1416 : divmod, NATIVE_CODE:code
+1416 - 1435 : mods16, NATIVE_CODE:code
+145f - 146d : negtmpb, NATIVE_CODE:code
+146d - 1475 : __multab10L, DATA:code
+1475 - 147c : print_str@proxy, NATIVE_CODE:code
+147c - 147d : spentry, DATA:data
+147d - 1482 : row_colors, DATA:data
+1482 - 14c2 : paddle_shape, DATA:data
+14c2 - 14fa : bitshift, DATA:data
+14fa - 14fc : score, DATA:bss
+14fc - 14fe : lives, DATA:bss
+14fe - 1500 : sfx_paddle_frames, DATA:bss
+1500 - 1540 : ball_shape, DATA:data
+1540 - 1540 : BSSStart, START:bss
+1540 - 1542 : sfx_brick_frames, DATA:bss
+1542 - 1544 : sfx_lose_frames, DATA:bss
+1544 - 1546 : music_active, DATA:bss
+1546 - 1548 : music_gap, DATA:bss
+1548 - 154a : bricks_left, DATA:bss
+154a - 157c : bricks, DATA:bss
+157c - 157e : paddle_x, DATA:bss
+157e - 1580 : aim_dir, DATA:bss
+1580 - 1582 : ball_dx, DATA:bss
+1582 - 1584 : ball_dy, DATA:bss
+1584 - 1586 : ball_launched, DATA:bss
+1586 - 1588 : ball_x, DATA:bss
+1588 - 158a : ball_y, DATA:bss
+158a - 158c : lose_freq, DATA:bss
+158c - 1598 : music_freqs, DATA:bss
+1598 - 15a4 : music_frames, DATA:bss
+15a4 - 15a6 : music_count, DATA:bss
+15a6 - 15a8 : music_index, DATA:bss
+15a8 - 15a9 : music_wave, DATA:bss
+15a9 - 15ab : music_timer, DATA:bss
+15ab - 15ab : BSSEnd, END:bss
+9ffc - a000 : main@stack, BSS:main@stack
+9ffc - 9ffc : StackEnd, END:stack
+
+objects by size
+0880 (041d) : main, NATIVE_CODE:code
+1247 (009a) : music_tick, NATIVE_CODE:code
+0cf3 (0097) : draw_arena, NATIVE_CODE:code
+0fd9 (0095) : sfx_tick, NATIVE_CODE:code
+138b (008b) : divmod, NATIVE_CODE:code
+11d4 (0073) : play_gameover_music, NATIVE_CODE:code
+1136 (0070) : play_win_music, NATIVE_CODE:code
+0dd3 (006f) : update_hud, NATIVE_CODE:code
+0e8f (006d) : init_bricks, NATIVE_CODE:code
+0c9d (0056) : init_sid, NATIVE_CODE:code
+0801 (0052) : startup, NATIVE_CODE:startup
+0d8a (0049) : print_str, NATIVE_CODE:code
+12e1 (0049) : poll_any_key, NATIVE_CODE:code
+0e42 (0041) : plot, NATIVE_CODE:code
+106e (0041) : key_down, NATIVE_CODE:code
+1482 (0040) : paddle_shape, DATA:data
+1500 (0040) : ball_shape, DATA:data
+0efc (003c) : init_sprites, NATIVE_CODE:code
+0f38 (003c) : reset_ball, NATIVE_CODE:code
+14c2 (0038) : bitshift, DATA:data
+154a (0032) : bricks, DATA:bss
+11a6 (002e) : start_note, NATIVE_CODE:code
+132a (002a) : silence_sid, NATIVE_CODE:code
+0f88 (0028) : set_sprite_pos, NATIVE_CODE:code
+10cc (0026) : sfx_brick_hit, NATIVE_CODE:code
+10f2 (0023) : sfx_lose_life, NATIVE_CODE:code
+1416 (001f) : mods16, NATIVE_CODE:code
+10af (001d) : sfx_paddle_hit, NATIVE_CODE:code
+0fb0 (001c) : sync_docked_ball, NATIVE_CODE:code
+1354 (001b) : divs16, NATIVE_CODE:code
+0f74 (0014) : set_sprite_pos@proxy, NATIVE_CODE:code
+136f (000e) : negaccu, NATIVE_CODE:code
+137d (000e) : negtmp, NATIVE_CODE:code
+145f (000e) : negtmpb, NATIVE_CODE:code
+0fcc (000d) : wait_vblank, NATIVE_CODE:code
+158c (000c) : music_freqs, DATA:bss
+1598 (000c) : music_frames, DATA:bss
+146d (0008) : __multab10L, DATA:code
+1475 (0007) : print_str@proxy, NATIVE_CODE:code
+147d (0005) : row_colors, DATA:data
+9ffc (0004) : main@stack, BSS:main@stack
+14fa (0002) : score, DATA:bss
+14fc (0002) : lives, DATA:bss
+14fe (0002) : sfx_paddle_frames, DATA:bss
+1540 (0002) : sfx_brick_frames, DATA:bss
+1542 (0002) : sfx_lose_frames, DATA:bss
+1544 (0002) : music_active, DATA:bss
+1546 (0002) : music_gap, DATA:bss
+1548 (0002) : bricks_left, DATA:bss
+157c (0002) : paddle_x, DATA:bss
+157e (0002) : aim_dir, DATA:bss
+1580 (0002) : ball_dx, DATA:bss
+1582 (0002) : ball_dy, DATA:bss
+1584 (0002) : ball_launched, DATA:bss
+1586 (0002) : ball_x, DATA:bss
+1588 (0002) : ball_y, DATA:bss
+158a (0002) : lose_freq, DATA:bss
+15a4 (0002) : music_count, DATA:bss
+15a6 (0002) : music_index, DATA:bss
+15a9 (0002) : music_timer, DATA:bss
+147c (0001) : spentry, DATA:data
+15a8 (0001) : music_wave, DATA:bss
+00f7 (0000) : ZeroStart, START:zeropage
+00f7 (0000) : ZeroEnd, END:zeropage
+1540 (0000) : BSSStart, START:bss
+15ab (0000) : BSSEnd, END:bss
+9ffc (0000) : StackEnd, END:stack
