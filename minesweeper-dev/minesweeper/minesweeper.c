@@ -249,10 +249,10 @@ static void draw_hud(void) {
     poke_str(BOARD_X, 4, status_buf, 7);
 
     if (game_over) {
-        poke_str(BOARD_X, 18, won ? "YOU WIN!  R:NEW " : "BOOM!     R:NEW ", won ? 5 : 10);
+        poke_str(BOARD_X, 18, won ? "YOU WIN!  R:NEW  " : "BOOM!     R:NEW  ", won ? 5 : 10);
     } else {
-        poke_str(BOARD_X, 18, "WASD MOVE SPC FLP", 14);
-        poke_str(BOARD_X, 19, "F FLAG    R RST ", 14);
+        poke_str(BOARD_X, 18, "WASD MOVE RET FLP", 14);
+        poke_str(BOARD_X, 19, "F FLAG    R RST  ", 14);
     }
 }
 
@@ -305,7 +305,7 @@ int main(void) {
                 state[i] = ST_HIDDEN;
                 if (flags_used > 0) flags_used--;
             }
-        } else if (k == ' ' || k == 13) {
+        } else if (k == 'g' || k == 'G') {
             unsigned char i = idx(cx, cy);
             if (state[i] == ST_HIDDEN) {
                 if (mine[i]) {
