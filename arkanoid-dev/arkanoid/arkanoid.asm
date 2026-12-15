@@ -50,7 +50,7 @@ startup: ; startup
 0852 : 60 __ __ RTS
 --------------------------------------------------------------------
 main: ; main()->i16
-; 419, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 419, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s1:
 0880 : a2 03 __ LDX #$03
 0882 : b5 53 __ LDA T5 + 0,x 
@@ -616,7 +616,7 @@ main: ; main()->i16
 0c9a : 4c 15 0a JMP $0a15 ; (main.s22 + 0)
 --------------------------------------------------------------------
 init_sid: ; init_sid()->void
-; 138, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 138, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0c9d : a9 00 __ LDA #$00
 0c9f : 8d 15 d4 STA $d415 
@@ -654,7 +654,7 @@ init_sid: ; init_sid()->void
 0cf2 : 60 __ __ RTS
 --------------------------------------------------------------------
 draw_arena: ; draw_arena()->void
-; 316, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 316, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0cf3 : a9 20 __ LDA #$20
 0cf5 : a2 fa __ LDX #$fa
@@ -737,7 +737,7 @@ draw_arena: ; draw_arena()->void
 0d88 : 85 15 __ STA P8 
 --------------------------------------------------------------------
 print_str: ; print_str(i16,i16,const u8*,u8)->void
-; 132, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 132, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0d8a : a9 00 __ LDA #$00
 0d8c : 85 45 __ STA T1 + 0 
@@ -782,7 +782,7 @@ print_str: ; print_str(i16,i16,const u8*,u8)->void
 0dd0 : 4c 9a 0d JMP $0d9a ; (print_str.l5 + 0)
 --------------------------------------------------------------------
 update_hud: ; update_hud()->void
-; 332, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 332, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0dd3 : a9 03 __ LDA #$03
 0dd5 : 85 43 __ STA T0 + 0 
@@ -843,7 +843,7 @@ update_hud: ; update_hud()->void
 0e40 : 85 0f __ STA P2 
 --------------------------------------------------------------------
 plot: ; plot(i16,i16,u8,u8)->void
-; 126, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 126, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0e42 : a5 0f __ LDA P2 ; (y + 0)
 0e44 : 0a __ __ ASL
@@ -892,7 +892,7 @@ plot: ; plot(i16,i16,u8,u8)->void
 0e89 : __ __ __ BYT 4c 49 56 45 53 00                               : LIVES.
 --------------------------------------------------------------------
 init_bricks: ; init_bricks()->void
-; 341, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 341, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0e8f : a9 00 __ LDA #$00
 0e91 : 85 45 __ STA T3 + 0 
@@ -955,7 +955,7 @@ init_bricks: ; init_bricks()->void
 0efb : 60 __ __ RTS
 --------------------------------------------------------------------
 init_sprites: ; init_sprites()->void
-; 299, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 299, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0efc : a9 80 __ LDA #$80
 0efe : 8d f8 07 STA $07f8 
@@ -988,7 +988,7 @@ init_sprites: ; init_sprites()->void
 0f37 : 60 __ __ RTS
 --------------------------------------------------------------------
 reset_ball: ; reset_ball()->void
-; 359, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 359, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0f38 : a9 00 __ LDA #$00
 0f3a : 8d 7d 15 STA $157d ; (paddle_x + 1)
@@ -1026,7 +1026,7 @@ set_sprite_pos@proxy: ; set_sprite_pos@proxy
 0f86 : 85 11 __ STA P4 
 --------------------------------------------------------------------
 set_sprite_pos: ; set_sprite_pos(u8,i16,i16)->void
-; 289, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 289, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0f88 : a6 0d __ LDX P0 ; (spr + 0)
 0f8a : 8a __ __ TXA
@@ -1053,7 +1053,7 @@ set_sprite_pos: ; set_sprite_pos(u8,i16,i16)->void
 0faf : 60 __ __ RTS
 --------------------------------------------------------------------
 sync_docked_ball: ; sync_docked_ball()->void
-; 354, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 354, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0fb0 : ad 7c 15 LDA $157c ; (paddle_x + 0)
 0fb3 : 18 __ __ CLC
@@ -1070,7 +1070,7 @@ sync_docked_ball: ; sync_docked_ball()->void
 0fcb : 60 __ __ RTS
 --------------------------------------------------------------------
 wait_vblank: ; wait_vblank()->void
-; 414, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 414, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0fcc : a9 fa __ LDA #$fa
 .l5:
@@ -1083,7 +1083,7 @@ wait_vblank: ; wait_vblank()->void
 0fd8 : 60 __ __ RTS
 --------------------------------------------------------------------
 sfx_tick: ; sfx_tick()->void
-; 196, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 196, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 0fd9 : ad ff 14 LDA $14ff ; (sfx_paddle_frames + 1)
 0fdc : 30 1c __ BMI $0ffa ; (sfx_tick.s5 + 0)
@@ -1170,7 +1170,7 @@ sfx_tick: ; sfx_tick()->void
 106d : 60 __ __ RTS
 --------------------------------------------------------------------
 key_down: ; key_down(u8,u8)->i16
-; 371, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 371, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 106e : ad 02 dc LDA $dc02 
 1071 : 85 1b __ STA ACCU + 0 
@@ -1203,7 +1203,7 @@ key_down: ; key_down(u8,u8)->i16
 10ae : 60 __ __ RTS
 --------------------------------------------------------------------
 sfx_paddle_hit: ; sfx_paddle_hit()->void
-; 174, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 174, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 10af : a9 40 __ LDA #$40
 10b1 : 8d 04 d4 STA $d404 
@@ -1220,7 +1220,7 @@ sfx_paddle_hit: ; sfx_paddle_hit()->void
 10cb : 60 __ __ RTS
 --------------------------------------------------------------------
 sfx_brick_hit: ; sfx_brick_hit(i16)->void
-; 181, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 181, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 10cc : 85 0d __ STA P0 ; (row + 0)
 10ce : 0a __ __ ASL
@@ -1243,7 +1243,7 @@ sfx_brick_hit: ; sfx_brick_hit(i16)->void
 10f1 : 60 __ __ RTS
 --------------------------------------------------------------------
 sfx_lose_life: ; sfx_lose_life()->void
-; 188, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 188, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 10f2 : a9 20 __ LDA #$20
 10f4 : 8d 12 d4 STA $d412 
@@ -1268,7 +1268,7 @@ sfx_lose_life: ; sfx_lose_life()->void
 1128 : __ __ __ BYT 50 52 45 53 53 20 41 4e 59 20 4b 45 59 00       : PRESS ANY KEY.
 --------------------------------------------------------------------
 play_win_music: ; play_win_music()->void
-; 231, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 231, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 1136 : a9 09 __ LDA #$09
 1138 : 8d 98 15 STA $1598 ; (music_frames[0] + 0)
@@ -1315,7 +1315,7 @@ play_win_music: ; play_win_music()->void
 11a5 : aa __ __ TAX
 --------------------------------------------------------------------
 start_note: ; start_note(i16)->void
-; 222, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 222, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 11a6 : 0a __ __ ASL
 11a7 : aa __ __ TAX
@@ -1338,7 +1338,7 @@ start_note: ; start_note(i16)->void
 11d3 : 60 __ __ RTS
 --------------------------------------------------------------------
 play_gameover_music: ; play_gameover_music()->void
-; 246, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 246, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 11d4 : a9 0a __ LDA #$0a
 11d6 : 8d 98 15 STA $1598 ; (music_frames[0] + 0)
@@ -1386,7 +1386,7 @@ play_gameover_music: ; play_gameover_music()->void
 1244 : 4c a6 11 JMP $11a6 ; (start_note.s4 + 0)
 --------------------------------------------------------------------
 music_tick: ; music_tick()->void
-; 261, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 261, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 1247 : ad 45 15 LDA $1545 ; (music_active + 1)
 124a : 0d 44 15 ORA $1544 ; (music_active + 0)
@@ -1473,7 +1473,7 @@ music_tick: ; music_tick()->void
 12de : 4c a6 11 JMP $11a6 ; (start_note.s4 + 0)
 --------------------------------------------------------------------
 poll_any_key: ; poll_any_key()->i16
-; 390, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 390, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 12e1 : ad 02 dc LDA $dc02 
 12e4 : 85 1c __ STA ACCU + 1 
@@ -1514,7 +1514,7 @@ poll_any_key: ; poll_any_key()->i16
 1328 : d0 e6 __ BNE $1310 ; (poll_any_key.s7 + 0)
 --------------------------------------------------------------------
 silence_sid: ; silence_sid()->void
-; 163, "C:/projects/c64/arkanoid-dev/arkanoid/arkanoid.c"
+; 163, "C:/projects/c64-dev/arkanoid-dev/arkanoid/arkanoid.c"
 .s4:
 132a : a9 00 __ LDA #$00
 132c : 8d 04 d4 STA $d404 

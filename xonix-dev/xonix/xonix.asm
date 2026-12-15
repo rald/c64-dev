@@ -50,7 +50,7 @@ startup: ; startup
 0852 : 60 __ __ RTS
 --------------------------------------------------------------------
 main: ; main()->i16
-; 452, "C:/projects/c64/xonix-dev/xonix/xonix.c"
+; 452, "C:/projects/c64-dev/xonix-dev/xonix/xonix.c"
 .s1:
 0880 : a2 09 __ LDX #$09
 0882 : b5 53 __ LDA T0 + 0,x 
@@ -511,7 +511,7 @@ main: ; main()->i16
 0b9e : 4c 06 09 JMP $0906 ; (main.s7 + 0)
 --------------------------------------------------------------------
 start_round: ; start_round(struct S#580*)->void
-; 262, "C:/projects/c64/xonix-dev/xonix/xonix.c"
+; 262, "C:/projects/c64-dev/xonix-dev/xonix/xonix.c"
 .s1:
 0ba1 : a5 53 __ LDA T1 + 0 
 0ba3 : 8d 9e 9f STA $9f9e ; (start_round@stack + 0)
@@ -722,7 +722,7 @@ clock: ; clock()->i32
 0d0a : 60 __ __ RTS
 --------------------------------------------------------------------
 update_claimed_pct: ; update_claimed_pct(struct S#580*)->void
-;  86, "C:/projects/c64/xonix-dev/xonix/xonix.c"
+;  86, "C:/projects/c64-dev/xonix-dev/xonix/xonix.c"
 .s4:
 0d0b : a2 00 __ LDX #$00
 0d0d : 86 44 __ STX T1 + 1 
@@ -793,7 +793,7 @@ update_claimed_pct: ; update_claimed_pct(struct S#580*)->void
 0d77 : 60 __ __ RTS
 --------------------------------------------------------------------
 draw_grid: ; draw_grid(const struct S#643*)->void
-; 142, "C:/projects/c64/xonix-dev/xonix/xonix.c"
+; 142, "C:/projects/c64-dev/xonix-dev/xonix/xonix.c"
 .s4:
 0d78 : a9 00 __ LDA #$00
 0d7a : 85 44 __ STA T1 + 0 
@@ -909,7 +909,7 @@ putpch: ; putpch(u8)->void
 0e21 : 60 __ __ RTS
 --------------------------------------------------------------------
 draw_hud: ; draw_hud(const struct S#643*)->void
-; 154, "C:/projects/c64/xonix-dev/xonix/xonix.c"
+; 154, "C:/projects/c64-dev/xonix-dev/xonix/xonix.c"
 .s4:
 0e22 : a2 17 __ LDX #$17
 0e24 : a0 00 __ LDY #$00
@@ -2601,7 +2601,7 @@ getch: ; getch()->u8
 1905 : 60 __ __ RTS
 --------------------------------------------------------------------
 set_direction: ; set_direction(struct S#580*,i16,i16)->void
-; 251, "C:/projects/c64/xonix-dev/xonix/xonix.c"
+; 251, "C:/projects/c64-dev/xonix-dev/xonix/xonix.c"
 .s4:
 1906 : a0 14 __ LDY #$14
 1908 : b1 0d __ LDA (P0),y ; (state + 0)
@@ -2663,7 +2663,7 @@ set_direction: ; set_direction(struct S#580*,i16,i16)->void
 1961 : 60 __ __ RTS
 --------------------------------------------------------------------
 capture_territory: ; capture_territory(struct S#580*)->void
-; 239, "C:/projects/c64/xonix-dev/xonix/xonix.c"
+; 239, "C:/projects/c64-dev/xonix-dev/xonix/xonix.c"
 .s4:
 1962 : a9 34 __ LDA #$34
 1964 : 85 43 __ STA T0 + 0 
@@ -2873,7 +2873,7 @@ capture_territory: ; capture_territory(struct S#580*)->void
 1ab5 : 4c d1 19 JMP $19d1 ; (capture_territory.l18 + 0)
 --------------------------------------------------------------------
 push_flood_cell: ; push_flood_cell(i16,i16)->bool
-; 179, "C:/projects/c64/xonix-dev/xonix/xonix.c"
+; 179, "C:/projects/c64-dev/xonix-dev/xonix/xonix.c"
 .s4:
 1ab8 : a5 0e __ LDA P1 ; (x + 1)
 1aba : 10 03 __ BPL $1abf ; (push_flood_cell.s5 + 0)
@@ -2961,7 +2961,7 @@ push_flood_cell: ; push_flood_cell(i16,i16)->bool
 1b3e : 60 __ __ RTS
 --------------------------------------------------------------------
 step_enemies: ; step_enemies(struct S#580*)->void
-; 387, "C:/projects/c64/xonix-dev/xonix/xonix.c"
+; 387, "C:/projects/c64-dev/xonix-dev/xonix/xonix.c"
 .s4:
 1b3f : a9 00 __ LDA #$00
 1b41 : 85 47 __ STA T2 + 0 
@@ -3212,7 +3212,7 @@ step_enemies: ; step_enemies(struct S#580*)->void
 1cd6 : 60 __ __ RTS
 --------------------------------------------------------------------
 enemy_blocked_at: ; enemy_blocked_at(i16,i16)->bool
-; 379, "C:/projects/c64/xonix-dev/xonix/xonix.c"
+; 379, "C:/projects/c64-dev/xonix-dev/xonix/xonix.c"
 .s4:
 1cd7 : a4 0d __ LDY P0 ; (x + 0)
 1cd9 : a5 0e __ LDA P1 ; (x + 1)

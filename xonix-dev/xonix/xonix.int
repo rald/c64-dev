@@ -1,13 +1,13 @@
 --------------------------------------------------------------------
-main: C:/projects/c64/xonix-dev/xonix/xonix.c:452
+main: C:/projects/c64-dev/xonix-dev/xonix/xonix.c:452
 $10 R0(L), $13 R1(L), $00 R2(I), $02 R3(I), $00 R4(P), $17 R5(I), $18 R6(I), $19 R7(C), 
-L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 453)		CONST	R0(P)[0..0]	<-	CG53(74:0 'game' A)	{S}
 0001 ( 325)		STOREG2		<-	V(-1 'sstack')+8 , R0(PF)+0 {V(74 'game' A)} [0..0]	{}
 0002 ( 325)		CALLN		<-	V(1 'start_round')+0 	{}
 0003 ( 456)		JUMP		<-		{}
 		==> 3
-L3: <= D-1: (5) Head P375 C:/projects/c64/xonix-dev/xonix/xonix.c
+L3: <= D-1: (5) Head P375 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 456)		LOADG1	R0(B)[0..1]	<-	V(74 'game' A)+0 	{}
 0001 ( 456)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 5
@@ -16,100 +16,100 @@ L5: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/conio.c
 0000 ( 345)		CONST	R0(C)[147..147]	<-	CI:147	{S}
 0001 ( 193)		JSR		<-	R0(CF)[147..147], V(-1 '')+0 	{}
 0002 ( 461)		RETV		<-	CI:0	{}
-L4: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 285)		CALLN	R0(C)	<-	V(13 'kbhit')+0 	{}
 0001 ( 456)		CONST	R4(P)[0..0]	<-	CG53(74:0 'game' A)	{S}
 0002 ( 285)		BRANCH		<-	R0(CF)	{}
 		==> 9
 		==> 6
-L9: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L9: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 289)		CALLN	R0(C)	<-	V(14 'getch')+0 	{}
 0001 ( 290)		RELOP19	R1(B)[0..1]	<-	R0(C), CC:113	{}
 0002 ( 290)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 11
 		==> 14
-L11: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L11: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 291)		STOREG1		<-	V(74 'game' A)+0 , CB:1	{}
 0001 ( 292)		JUMP		<-		{}
 		==> 6
-L6: <= D-1: (9)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L6: <= D-1: (9)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 424)		CALLN	R1(L)	<-	V(2 'clock')+0 	{}
 0001 (  83)		LOADG1	R0(B)[0..1]	<-	V(74 'game' A)+1 	{}
 0002 (  83)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 3
 		==> 60
-L60: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L60: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  83)		LOADG1	R0(B)[0..1]	<-	V(74 'game' A)+2 	{}
 0001 (  83)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 3
 		==> 58
-L58: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L58: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 432)		LOADG4	R0(L)[-2147483648..2147483647]	<-	V(74 'game' A)+3 	{}
 0001 ( 432)		BINOP2	R0(L)	<-	R1(L), R0(LF)[-2147483648..2147483647]	{}
 0002 ( 432)		RELOP21	R0(B)[0..1]	<-	R0(LF), CL:6	{}
 0003 ( 432)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 63
 		==> 67
-L63: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L63: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 433)		STOREG4		<-	V(74 'game' A)+3 , R1(L)	{}
 0001 ( 334)		LOADG2	R0(I)[-32768..32767]	<-	V(74 'game' A)+16 	{}
 0002 ( 334)		RELOP19	R2(B)[0..1]	<-	R0(I)[-32768..32767], CI:0	{}
 0003 ( 334)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 70
 		==> 69
-L70: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L70: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 334)		CONST	R0(I)[-32768..32767]	<-	CI:0	{}
 0001 ( 334)		LOADG2	R2(I)[-32768..32767]	<-	V(74 'game' A)+18 	{}
 0002 ( 334)		RELOP19	R2(B)[0..1]	<-	R2(IF)[-32768..32767], CI:0	{}
 0003 ( 334)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 67
 		==> 69
-L67: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L67: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 434)		CONST	R2(B)[0..0]	<-	CI:0	{}
 0001 ( 432)		JUMP		<-		{}
 		==> 65
-L65: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L65: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  83)		LOADG1	R3(B)[0..1]	<-	V(74 'game' A)+1 	{}
 0001 (  83)		BRANCH		<-	R3(B)[0..1]	{}
 		==> 134
 		==> 140
-L134: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L134: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 443)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 142
 		==> 145
-L142: <= D-1: (5)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L142: <= D-1: (5)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 444)		STOREC2		<-	V(9 '')+0 , R4(PF)+0 {V(74 'game' A)} [0..0]	{}
 0001 ( 444)		CALLN		<-	V(7 'draw_hud')+0 	{}
 0002 ( 443)		JUMP		<-		{}
 		==> 3
-L145: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L145: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  83)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 142
 		==> 151
-L151: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L151: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  83)		LOADG1	R0(B)[0..1]	<-	V(74 'game' A)+2 	{}
 0001 (  83)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 142
 		==> 3
-L140: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L140: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  83)		LOADG1	R0(B)[0..1]	<-	V(74 'game' A)+2 	{}
 0001 (  83)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 134
 		==> 138
-L138: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L138: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 437)		LOADG4	R0(L)[-2147483648..2147483647]	<-	V(74 'game' A)+7 	{}
 0001 ( 437)		BINOP2	R0(L)	<-	R1(L), R0(LF)[-2147483648..2147483647]	{}
 0002 ( 437)		RELOP21	R0(B)[0..1]	<-	R0(LF), CL:12	{}
 0003 ( 437)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 132
 		==> 134
-L132: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L132: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 439)		STOREC2		<-	V(4 '')+0 , R4(P)+0 {V(74 'game' A)} [0..0]	{}
 0001 ( 438)		STOREG4		<-	V(74 'game' A)+7 , R1(LF)	{}
 0002 ( 439)		CALLN		<-	V(18 'step_enemies')+0 	{}
 0003 ( 443)		JUMP		<-		{}
 		==> 142
-L69: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L69: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 339)		LOADG2	R2(I)[-32768..32767]	<-	V(74 'game' A)+14 	{}
 0001 ( 339)		LOADG2	R3(I)[-32768..32767]	<-	V(74 'game' A)+18 	{}
 0002 ( 339)		BINOP1	R5(I)	<-	R3(IF)[-32768..32767], R2(I)[-32768..32767]	{}
@@ -119,30 +119,30 @@ L69: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0006 ( 341)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 72
 		==> 74
-L72: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L72: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 341)		CONST	R6(I)[0..0]	<-	CI:0	{}
 0001 ( 342)		JUMP		<-		{}
 		==> 77
-L77: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L77: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 343)		RELOP24	R0(B)[0..1]	<-	R5(I), CI:0	{}
 0001 ( 343)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 78
 		==> 80
-L78: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L78: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 343)		CONST	R5(I)[0..0]	<-	CI:0	{}
 0001 ( 344)		JUMP		<-		{}
 		==> 83
-L83: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L83: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 346)		RELOP19	R0(B)[0..1]	<-	R6(I)[0..39], R3(I)[-32768..32767]	{}
 0001 ( 346)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 87
 		==> 86
-L87: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L87: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 346)		RELOP19	R0(B)[0..1]	<-	R5(I)[0..22], R2(I)[-32768..32767]	{}
 0001 ( 346)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 67
 		==> 86
-L86: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L86: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 350)		BINOP3	R0(I)[0..880]	<-	R5(I)[0..22], CI:40	{}
 0001 ( 350)		LEAG	R0(P)[0..880]	<-	V(6 'grid' A)+0 , R0(IF)[0..880]	{}
 0002 ( 350)		LEAI	R0(P)+0 {V(6 'grid' A)} [0..919]	<-	R0(PF)+0 {V(6 'grid' A)} [0..880], R6(I)[0..39]	{}
@@ -151,11 +151,11 @@ L86: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0005 ( 351)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 89
 		==> 91
-L89: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L89: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 352)		STOREG1		<-	V(74 'game' A)+1 , CB:1	{}
 0001 ( 432)		JUMP		<-		{}
 		==> 142
-L91: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L91: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  61)		STOREC1		<-	V(0 '')+0 , R3(C)[0..40]	{}
 0001 (  61)		STOREC1		<-	V(1 '')+0 , R2(C)[0..23]	{}
 0002 ( 357)		BINOP3	R2(I)[0..920]	<-	R2(IF)[0..23], CI:40	{}
@@ -165,7 +165,7 @@ L91: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0006 ( 356)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 93
 		==> 94
-L93: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L93: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 357)		STOREI1		<-	R0(PF)+0 {V(6 'grid' A)} [0..960], CC:2	{}
 0001 (  61)		CALLN		<-	V(5 'gotoxy')+0 	{}
 0002 ( 340)		STOREC1		<-	V(0 '')+0 , CC:43	{}
@@ -179,32 +179,32 @@ L95: <= D-1: (2)  P-1 C:/projects/programs/oscar64/include/conio.c
 0004 ( 366)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 113
 		==> 112
-L113: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L113: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 368)		LOADG1	R0(B)[0..1]	<-	V(74 'game' A)+20 	{}
 0001 ( 368)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 117
 		==> 114
-L117: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L117: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 370)		STOREC2		<-	V(4 '')+0 , R4(P)+0 {V(74 'game' A)} [0..0]	{}
 0001 ( 369)		STOREG1		<-	V(74 'game' A)+20 , CB:0	{}
 0002 ( 370)		CALLN		<-	V(16 'capture_territory')+0 	{}
 0003 ( 368)		JUMP		<-		{}
 		==> 114
-L114: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L114: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  83)		LOADG1	R0(B)[0..1]	<-	V(74 'game' A)+1 	{}
 0001 (  83)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 207
 		==> 127
-L207: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L207: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 434)		CONST	R2(B)[1..1]	<-	CI:1	{}
 0001 ( 432)		JUMP		<-		{}
 		==> 65
-L127: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L127: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  83)		LOADG1	R0(B)[0..1]	<-	V(74 'game' A)+2 	{}
 0001 (  83)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 207
 		==> 125
-L125: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L125: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 374)		LOADG2	R0(I)[-32768..32767]	<-	V(74 'game' A)+12 	{}
 0001 (  61)		STOREC1		<-	V(0 '')+0 , R0(CF)[-32768..32767]	{}
 0002 ( 374)		LOADG2	R0(I)[-32768..32767]	<-	V(74 'game' A)+14 	{}
@@ -214,176 +214,176 @@ L125: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0006 ( 340)		CALLN		<-	V(6 'putpch')+0 	{}
 0007 ( 432)		JUMP		<-		{}
 		==> 207
-L112: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L112: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 367)		STOREG1		<-	V(74 'game' A)+20 , CB:1	{}
 0001 ( 366)		JUMP		<-		{}
 		==> 114
-L94: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L94: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 360)		LOADI1	R0(C)[0..3]	<-	R0(PF)+0 {V(6 'grid' A)} [0..960]	{}
 0001 (  66)		RELOP19	R2(B)[0..1]	<-	R0(C)[0..3], CC:2	{}
 0002 (  66)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 102
 		==> 106
-L102: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L102: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  70)		CONST	R0(C)[43..43]	<-	CI:43	{}
 0001 (  70)		JUMP		<-		{}
 		==> 99
-L99: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L99: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  61)		CALLN		<-	V(5 'gotoxy')+0 	{}
 0001 ( 340)		STOREC1		<-	V(0 '')+0 , R0(CF)[32..43]	{}
 0002 (  62)		JUMP		<-		{}
 		==> 95
-L106: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L106: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  66)		RELOP28	R2(B)[0..1]	<-	R0(C)[0..3], CC:2	{}
 0001 (  66)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 108
 		==> 104
-L108: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L108: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  66)		BRANCH		<-	R0(CF)[0..1]	{}
 		==> 101
 		==> 104
-L101: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L101: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  68)		CONST	R0(C)[35..35]	<-	CI:35	{}
 0001 (  68)		JUMP		<-		{}
 		==> 99
-L104: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L104: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  74)		CONST	R0(C)[32..32]	<-	CI:32	{}
 0001 (  74)		JUMP		<-		{}
 		==> 99
-L80: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L80: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 344)		RELOP27	R0(B)[0..1]	<-	R5(I)[0..32767], CI:22	{}
 0001 ( 344)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 81
 		==> 83
-L81: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L81: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 344)		CONST	R5(I)[22..22]	<-	CI:22	{}
 0001 ( 346)		JUMP		<-		{}
 		==> 83
-L74: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L74: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 342)		RELOP27	R0(B)[0..1]	<-	R6(I)[0..32767], CI:39	{}
 0001 ( 342)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 75
 		==> 77
-L75: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L75: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 342)		CONST	R6(I)[39..39]	<-	CI:39	{}
 0001 ( 343)		JUMP		<-		{}
 		==> 77
-L14: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L14: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 290)		RELOP19	R1(B)[0..1]	<-	R0(C), CC:81	{}
 0001 ( 290)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 11
 		==> 13
-L13: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L13: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  83)		LOADG1	R1(B)[0..1]	<-	V(74 'game' A)+1 	{}
 0001 (  83)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 20
 		==> 23
-L20: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L20: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 296)		RELOP19	R1(B)[0..1]	<-	R0(C), CC:114	{}
 0001 ( 296)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 25
 		==> 28
-L25: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L25: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 297)		STOREG2		<-	V(-1 'sstack')+8 , R4(P)+0 {V(74 'game' A)} [0..0]	{}
 0001 ( 297)		CALLN		<-	V(1 'start_round')+0 	{}
 0002 ( 296)		JUMP		<-		{}
 		==> 6
-L28: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L28: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 296)		RELOP19	R0(B)[0..1]	<-	R0(CF), CC:82	{}
 0001 ( 296)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 25
 		==> 6
-L23: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L23: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  83)		LOADG1	R1(B)[0..1]	<-	V(74 'game' A)+2 	{}
 0001 (  83)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 20
 		==> 21
-L21: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L21: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP19	R1(B)[0..1]	<-	R0(C), CC:97	{}
 0001 ( 302)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 33
 		==> 38
-L33: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L33: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 313)		STOREC2		<-	V(2 '')+0 , CI:-1	{}
 0001 ( 314)		JUMP		<-		{}
 		==> 208
-L208: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L208: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 317)		STOREC2		<-	V(4 '')+0 , CI:0	{}
 0001 ( 318)		JUMP		<-		{}
 		==> 206
-L206: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L206: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 313)		STOREC2		<-	V(0 '')+0 , R4(P)+0 {V(74 'game' A)} [0..0]	{}
 0001 ( 309)		CALLN		<-	V(15 'set_direction')+0 	{}
 0002 ( 310)		JUMP		<-		{}
 		==> 6
-L38: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L38: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP28	R1(B)[0..1]	<-	R0(C), CC:97	{}
 0001 ( 302)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 40
 		==> 39
-L40: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L40: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP19	R1(B)[0..1]	<-	R0(C)[0..96], CC:83	{}
 0001 ( 302)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 32
 		==> 41
-L32: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L32: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 309)		STOREC2		<-	V(2 '')+0 , CI:0	{}
 0001 ( 309)		STOREC2		<-	V(4 '')+0 , CI:1	{}
 0002 ( 310)		JUMP		<-		{}
 		==> 206
-L41: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L41: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP28	R1(B)[0..1]	<-	R0(C)[0..96], CC:83	{}
 0001 ( 302)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 43
 		==> 42
-L43: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L43: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP19	R1(B)[0..1]	<-	R0(C)[0..82], CC:65	{}
 0001 ( 302)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 33
 		==> 44
-L44: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L44: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP19	R0(B)[0..1]	<-	R0(CF)[0..82], CC:68	{}
 0001 ( 302)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 34
 		==> 6
-L34: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L34: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 317)		STOREC2		<-	V(2 '')+0 , CI:1	{}
 0001 ( 318)		JUMP		<-		{}
 		==> 208
-L42: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L42: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP19	R0(B)[0..1]	<-	R0(CF)[83..96], CC:87	{}
 0001 ( 302)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 31
 		==> 6
-L31: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L31: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 305)		STOREC2		<-	V(2 '')+0 , CI:0	{}
 0001 ( 305)		STOREC2		<-	V(4 '')+0 , CI:-1	{}
 0002 ( 306)		JUMP		<-		{}
 		==> 206
-L39: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L39: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP19	R1(B)[0..1]	<-	R0(C), CC:115	{}
 0001 ( 302)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 32
 		==> 47
-L47: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L47: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP28	R1(B)[0..1]	<-	R0(C), CC:115	{}
 0001 ( 302)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 49
 		==> 48
-L49: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L49: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP19	R0(B)[0..1]	<-	R0(CF)[0..114], CC:100	{}
 0001 ( 302)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 34
 		==> 6
-L48: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L48: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 302)		RELOP19	R0(B)[0..1]	<-	R0(CF), CC:119	{}
 0001 ( 302)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 31
 		==> 6
 --------------------------------------------------------------------
-start_round: C:/projects/c64/xonix-dev/xonix/xonix.c:262
+start_round: C:/projects/c64-dev/xonix-dev/xonix/xonix.c:262
 $00 R0(L), $10 R1(P), $04 R2(I), $12 R3(P), 
-L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 263)		LOADG2	R1(P)	<-	V(-1 'sstack')+8 	{S}
 0001 ( 263)		STOREI1		<-	R1(P)+0, CB:0	{}
 0002 ( 264)		STOREI1		<-	R1(P)+1, CB:0	{}
@@ -403,7 +403,7 @@ L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0010 ( 108)		CONST	R2(I)[0..0]	<-	CI:0	{}
 0011 ( 111)		JUMP		<-		{}
 		==> 85
-L85: <= D-1: (2) Head P273 C:/projects/c64/xonix-dev/xonix/xonix.c
+L85: <= D-1: (2) Head P273 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 111)		LEAG	R3(P)[0..39]	<-	V(6 'grid' A)+0 , R2(I)[0..39]	{}
 0001 ( 111)		STOREI1		<-	R3(PF)+0 {V(6 'grid' A)} [0..39], CC:1	{}
 0002 ( 108)		BINOP1	R2(I)[1..40]	<-	R2(IF)[0..39], CI:1	{}
@@ -411,27 +411,27 @@ L85: <= D-1: (2) Head P273 C:/projects/c64/xonix-dev/xonix/xonix.c
 0004 ( 108)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 85
 		==> 272
-L272: <= D-1: (2) Head P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L272: <= D-1: (2) Head P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 107)		JUMP		<-		{}
 		==> 6
-L6: <= D-1: (2) Head P272 C:/projects/c64/xonix-dev/xonix/xonix.c
+L6: <= D-1: (2) Head P272 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 107)		BINOP1	R1(I)[1..23]	<-	R1(IF)[0..22], CI:1	{}
 0001 ( 107)		RELOP28	R2(B)[0..1]	<-	R1(I)[1..23], CI:23	{}
 0002 ( 107)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 5
 		==> 3
-L5: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L5: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 108)		CONST	R2(I)[0..0]	<-	CI:0	{}
 0001 ( 113)		LEAG	R0(P)[40..880]	<-	R0(PF)[0..880], CI:40	{}
 0002 ( 110)		RELOP19	R3(B)[0..1]	<-	R1(I)[1..22], CI:22	{I}
 0003 ( 110)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 254
 		==> 98
-L254: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L254: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 110)		CONST	R1(I)[1..22]	<-	CI:22	{}
 0001 ( 111)		JUMP		<-		{}
 		==> 12
-L12: <= D-1: (2) Head P268 C:/projects/c64/xonix-dev/xonix/xonix.c
+L12: <= D-1: (2) Head P268 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 111)		LEAI	R3(P)+0 {V(6 'grid' A)} [40..919]	<-	R0(P)+0 {V(6 'grid' A)} [40..880], R2(I)[0..39]	{}
 0001 ( 111)		STOREI1		<-	R3(PF)+0 {V(6 'grid' A)} [40..919], CC:1	{}
 0002 ( 108)		BINOP1	R2(I)[1..40]	<-	R2(IF)[0..39], CI:1	{}
@@ -439,34 +439,34 @@ L12: <= D-1: (2) Head P268 C:/projects/c64/xonix-dev/xonix/xonix.c
 0004 ( 108)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 12
 		==> 272
-L98: <= D-1: (2) Head P270 C:/projects/c64/xonix-dev/xonix/xonix.c
+L98: <= D-1: (2) Head P270 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 111)		LEAI	R3(P)+0 {V(6 'grid' A)} [40..919]	<-	R0(P)+0 {V(6 'grid' A)} [40..880], R2(I)[0..39]	{}
 0001 ( 111)		STOREI1		<-	R3(PF)+0 {V(6 'grid' A)} [40..919], CC:1	{}
 0002 ( 108)		JUMP		<-		{}
 		==> 97
-L97: <= D-1: (2) Head P269 C:/projects/c64/xonix-dev/xonix/xonix.c
+L97: <= D-1: (2) Head P269 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 108)		BINOP1	R2(I)[1..40]	<-	R2(IF)[0..39], CI:1	{}
 0001 ( 108)		RELOP28	R3(B)[0..1]	<-	R2(I)[1..40], CI:40	{}
 0002 ( 108)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 99
 		==> 6
-L99: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L99: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 109)		RELOP19	R3(B)[0..1]	<-	R2(I)[1..39], CI:39	{}
 0001 ( 109)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 98
 		==> 100
-L100: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L100: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 113)		LEAI	R3(P)+0 {V(6 'grid' A)} [41..919]	<-	R0(P)+0 {V(6 'grid' A)} [40..880], R2(I)[1..39]	{}
 0001 ( 113)		STOREI1		<-	R3(PF)+0 {V(6 'grid' A)} [41..919], CC:0	{}
 0002 ( 108)		JUMP		<-		{}
 		==> 97
-L3: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L3: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 108)		CONST	R0(I)[0..0]	<-	CI:0	{}
 0001 ( 276)		LOADG2	R3(P)	<-	V(-1 'sstack')+8 	{S}
 0002 ( 127)		LEAI	R1(P)+0	<-	R3(P)+0, CI:21	{I}
 0003 ( 127)		JUMP		<-		{}
 		==> 20
-L20: <= D-1: (2) Head P271 C:/projects/c64/xonix-dev/xonix/xonix.c
+L20: <= D-1: (2) Head P271 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 127)		LEAG	R2(P)[0..6]	<-	V(7 'start_x')+0 , R0(I)[0..6]	{}
 0001 ( 127)		LOADI2	R2(I)[-32768..32767]	<-	R2(PF)+0 {V(7 'start_x')} [0..6]	{}
 0002 ( 127)		STOREI2		<-	R1(P)+0, R2(IF)[-32768..32767]	{}
@@ -485,7 +485,7 @@ L20: <= D-1: (2) Head P271 C:/projects/c64/xonix-dev/xonix/xonix.c
 000f ( 126)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 20
 		==> 18
-L18: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L18: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 277)		STOREC2		<-	V(0 '')+0 , R3(P)	{}
 0001 ( 277)		CALLN		<-	V(3 'update_claimed_pct')+0 	{}
 0002 ( 278)		STOREC2		<-	V(2 '')+0 , R3(P)	{}
@@ -500,41 +500,41 @@ L0: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/time.c
 0000 (  46)		JSR		<-	V(-1 '')+0 	{}
 0001 (  56)		RET		<-		{}
 --------------------------------------------------------------------
-update_claimed_pct: C:/projects/c64/xonix-dev/xonix/xonix.c:86
+update_claimed_pct: C:/projects/c64-dev/xonix-dev/xonix/xonix.c:86
 $00 R0(L), $00 R1(I), $00 R2(I), $00 R3(P), 
-L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  92)		CONST	R0(P)[0..0]	<-	CG920(6:0 'grid' A)	{I}
 0001 (  88)		CONST	R1(I)[0..0]	<-	CI:0	{}
 0002 (  91)		JUMP		<-		{}
 		==> 2
-L2: <= D-1: (2) Head P122 C:/projects/c64/xonix-dev/xonix/xonix.c
+L2: <= D-1: (2) Head P122 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  91)		CONST	R2(I)[0..0]	<-	CI:0	{}
 0001 (  92)		JUMP		<-		{}
 		==> 6
-L6: <= D-1: (2) Head P121 C:/projects/c64/xonix-dev/xonix/xonix.c
+L6: <= D-1: (2) Head P121 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  92)		LEAI	R3(P)+0 {V(6 'grid' A)} [0..919]	<-	R0(P)+0 {V(6 'grid' A)} [0..880], R2(I)[0..39]	{}
 0001 (  92)		LOADI1	R3(C)[0..3]	<-	R3(PF)+0 {V(6 'grid' A)} [0..919]	{}
 0002 (  92)		RELOP19	R3(B)[0..1]	<-	R3(CF)[0..3], CC:1	{}
 0003 (  92)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 9
 		==> 5
-L9: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L9: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  93)		BINOP1	R1(I)[1..]	<-	R1(IF)[0..], CI:1	{}
 0001 (  91)		JUMP		<-		{}
 		==> 5
-L5: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L5: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  91)		BINOP1	R2(I)[1..40]	<-	R2(IF)[0..39], CI:1	{}
 0001 (  91)		RELOP28	R3(B)[0..1]	<-	R2(I)[1..40], CI:40	{}
 0002 (  91)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 6
 		==> 3
-L3: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L3: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  92)		LEAG	R0(P)[40..880]	<-	R0(PF)[0..880], CI:40	{}
 0001 (  90)		RELOP20	R2(B)[0..1]	<-	R0(P)[40..880], V(6 'grid' A)+920 	{}
 0002 (  90)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 2
 		==> 4
-L4: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  98)		CONV39	R0(L)[0..65535]	<-	R1(IF)[0..]	{}
 0001 (  98)		BINOP3	R0(L)[0..6553500]	<-	R0(LF)[0..65535], CL:100	{}
 0002 (  98)		BINOP4	R0(L)[0..7123]	<-	R0(LF)[0..6553500], CL:920	{}
@@ -544,36 +544,36 @@ L4: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0006 (  99)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 12
 		==> 14
-L12: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L12: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 100)		STOREI1		<-	R1(PF)+2, CB:1	{}
 0001 (  99)		JUMP		<-		{}
 		==> 14
-L14: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L14: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 102)		RET		<-		{}
 --------------------------------------------------------------------
-draw_grid: C:/projects/c64/xonix-dev/xonix/xonix.c:142
+draw_grid: C:/projects/c64-dev/xonix-dev/xonix/xonix.c:142
 $00 R0(P), $01 R1(I), $02 R2(P), $04 R3(I), $06 R4(I), 
-L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 145)		CONST	R1(I)[0..0]	<-	CI:0	{}
 0001 ( 147)		CONST	R2(P)[0..0]	<-	CG920(6:0 'grid' A)	{I}
 0002 ( 146)		JUMP		<-		{}
 		==> 2
-L2: <= D-1: (2) Head P174 C:/projects/c64/xonix-dev/xonix/xonix.c
+L2: <= D-1: (2) Head P174 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 146)		CONST	R3(I)[0..0]	<-	CI:0	{}
 0001 ( 147)		JUMP		<-		{}
 		==> 6
-L6: <= D-1: (2) Head P173 C:/projects/c64/xonix-dev/xonix/xonix.c
+L6: <= D-1: (2) Head P173 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 147)		LEAI	R0(P)+0 {V(6 'grid' A)} [0..919]	<-	R2(P)+0 {V(6 'grid' A)} [0..880], R3(I)[0..39]	{}
 0001 ( 147)		LOADI1	R0(C)[0..3]	<-	R0(PF)+0 {V(6 'grid' A)} [0..919]	{}
 0002 (  66)		RELOP19	R4(B)[0..1]	<-	R0(C)[0..3], CC:2	{}
 0003 (  66)		BRANCH		<-	R4(BF)[0..1]	{}
 		==> 13
 		==> 17
-L13: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L13: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  70)		CONST	R0(C)[43..43]	<-	CI:43	{}
 0001 (  70)		JUMP		<-		{}
 		==> 10
-L10: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L10: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  61)		STOREC1		<-	V(0 '')+0 , R3(C)[0..39]	{}
 0001 (  61)		STOREC1		<-	V(1 '')+0 , R1(C)[0..22]	{}
 0002 (  61)		CALLN		<-	V(5 'gotoxy')+0 	{}
@@ -584,20 +584,20 @@ L10: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0007 ( 146)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 6
 		==> 3
-L3: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L3: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 147)		LEAG	R2(P)[40..880]	<-	R2(PF)[0..880], CI:40	{}
 0001 ( 145)		BINOP1	R1(I)[1..23]	<-	R1(IF)[0..22], CI:1	{}
 0002 ( 145)		RELOP28	R0(B)[0..1]	<-	R1(I)[1..23], CI:23	{}
 0003 ( 145)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 2
 		==> 4
-L4: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 150)		LOADZ2	R2(P)	<-	V(2 '')+0 	{S}
 0001 ( 138)		LEAI	R3(P)+0	<-	R2(P)+0, CI:21	{I}
 0002 ( 138)		CONST	R4(I)[0..0]	<-	CI:0	{}
 0003 ( 138)		JUMP		<-		{}
 		==> 25
-L25: <= D-1: (2) Head P172 C:/projects/c64/xonix-dev/xonix/xonix.c
+L25: <= D-1: (2) Head P172 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 138)		LEAI	R0(P)+0	<-	R3(P)+0, R4(I)[0..24]	{}
 0001 ( 138)		LOADI2	R1(I)[-32768..32767]	<-	R0(P)+0	{}
 0002 (  61)		STOREC1		<-	V(0 '')+0 , R1(CF)[-32768..32767]	{}
@@ -611,7 +611,7 @@ L25: <= D-1: (2) Head P172 C:/projects/c64/xonix-dev/xonix/xonix.c
 000a ( 137)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 25
 		==> 23
-L23: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L23: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 151)		LOADI2	R0(I)[-32768..32767]	<-	R2(P)+12	{}
 0001 (  61)		STOREC1		<-	V(0 '')+0 , R0(CF)[-32768..32767]	{}
 0002 ( 151)		LOADI2	R0(I)[-32768..32767]	<-	R2(PF)+14	{}
@@ -620,20 +620,20 @@ L23: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0005 ( 340)		STOREC1		<-	V(0 '')+0 , CC:88	{}
 0006 ( 340)		CALLN		<-	V(6 'putpch')+0 	{}
 0007 ( 152)		RET		<-		{}
-L17: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L17: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  66)		RELOP28	R4(B)[0..1]	<-	R0(C)[0..3], CC:2	{}
 0001 (  66)		BRANCH		<-	R4(BF)[0..1]	{}
 		==> 19
 		==> 15
-L19: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L19: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  66)		BRANCH		<-	R0(CF)[0..1]	{}
 		==> 12
 		==> 15
-L12: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L12: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  68)		CONST	R0(C)[35..35]	<-	CI:35	{}
 0001 (  68)		JUMP		<-		{}
 		==> 10
-L15: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L15: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  74)		CONST	R0(C)[32..32]	<-	CI:32	{}
 0001 (  74)		JUMP		<-		{}
 		==> 10
@@ -683,9 +683,9 @@ L8: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/conio.c
 0001 ( 239)		JUMP		<-		{}
 		==> 13
 --------------------------------------------------------------------
-draw_hud: C:/projects/c64/xonix-dev/xonix/xonix.c:154
+draw_hud: C:/projects/c64-dev/xonix-dev/xonix/xonix.c:154
 $00 R0(P), $02 R1(I), $04 R2(B), 
-L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 155)		STOREC1		<-	V(0 '')+0 , CC:0	{}
 0001 ( 155)		STOREC1		<-	V(1 '')+0 , CC:23	{}
 0002 ( 155)		CALLN		<-	V(5 'gotoxy')+0 	{}
@@ -696,25 +696,25 @@ L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0007 ( 156)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 1
 		==> 2
-L1: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L1: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 157)		CONST	R0(P)[0..0]	<-	CG0(44:0 '')	{S}
 0001 ( 156)		JUMP		<-		{}
 		==> 3
-L3: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L3: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 157)		STOREG2		<-	V(-1 'sstack')+2 , R1(IF)[0..255]	{}
 0001 ( 159)		STOREG2		<-	V(-1 'sstack')+0 , R0(PF)+0 {V(45 '')} [0..0]	{}
 0002 ( 157)		CALLN		<-	V(8 'printf')+0 	{}
 0003 ( 166)		RET		<-		{}
-L2: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L2: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 158)		LOADI1	R2(B)[0..1]	<-	R0(P)+1	{}
 0001 ( 158)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 4
 		==> 5
-L4: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 159)		CONST	R0(P)[0..0]	<-	CG0(45:0 '')	{S}
 0001 ( 158)		JUMP		<-		{}
 		==> 3
-L5: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L5: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 161)		STOREG2		<-	V(-1 'sstack')+6 , R1(IF)[0..255]	{}
 0001 ( 162)		LOADI2	R1(I)[-32768..32767]	<-	R0(P)+12	{}
 0002 ( 163)		LOADI2	R0(I)[-32768..32767]	<-	R0(PF)+14	{}
@@ -2101,9 +2101,9 @@ L7: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/conio.c
 L8: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/conio.c
 0000 ( 325)		RETV		<-	R0(CF)	{}
 --------------------------------------------------------------------
-set_direction: C:/projects/c64/xonix-dev/xonix/xonix.c:251
+set_direction: C:/projects/c64-dev/xonix-dev/xonix/xonix.c:251
 $00 R0(I), $00 R1(I), $00 R2(P), $00 R3(I), $00 R4(B), 
-L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 251)		LOADZ2	R0(I)[-32768..32767]	<-	V(4 '')+0 	{S}
 0001 ( 251)		LOADZ2	R1(I)[-32768..32767]	<-	V(2 '')+0 	{S}
 0002 ( 252)		LOADZ2	R2(P)	<-	V(0 '')+0 	{S}
@@ -2111,49 +2111,49 @@ L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0004 ( 254)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 10
 		==> 9
-L10: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L10: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 248)		LOADI2	R3(I)[-32768..32767]	<-	R2(P)+16	{}
 0001 ( 248)		RELOP20	R4(B)[0..1]	<-	R3(I)[-32768..32767], CI:0	{}
 0002 ( 248)		BRANCH		<-	R4(BF)[0..1]	{}
 		==> 16
 		==> 15
-L16: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L16: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 248)		UNOP11	R3(I)[-32767..32768]	<-	R3(IF)[-32768..32767]	{}
 0001 ( 248)		RELOP19	R3(B)[0..1]	<-	R1(I)[-1..1], R3(IF)[-32767..32768]	{}
 0002 ( 248)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 12
 		==> 15
-L12: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L12: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 255)		RET		<-		{}
-L15: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L15: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 248)		LOADI2	R3(I)[-32768..32767]	<-	R2(P)+18	{}
 0001 ( 248)		RELOP20	R4(B)[0..1]	<-	R3(I)[-32768..32767], CI:0	{}
 0002 ( 248)		BRANCH		<-	R4(BF)[0..1]	{}
 		==> 17
 		==> 9
-L17: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L17: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 248)		UNOP11	R3(I)[-32767..32768]	<-	R3(IF)[-32768..32767]	{}
 0001 ( 248)		RELOP19	R3(B)[0..1]	<-	R0(I)[-1..1], R3(IF)[-32767..32768]	{}
 0002 ( 248)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 12
 		==> 9
-L9: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L9: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 258)		STOREI2		<-	R2(P)+16, R1(IF)[-1..1]	{}
 0001 ( 259)		STOREI2		<-	R2(PF)+18, R0(IF)[-1..1]	{}
 0002 ( 251)		RET		<-		{}
 --------------------------------------------------------------------
-capture_territory: C:/projects/c64/xonix-dev/xonix/xonix.c:239
+capture_territory: C:/projects/c64-dev/xonix-dev/xonix/xonix.c:239
 $00 R0(P), $07 R1(P), $09 R2(I), $0a R3(P), $02 R4(P), $00 R5(P), $04 R6(B), 
-L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 174)		CONST	R0(P)[0..0]	<-	CG920(6:0 'grid' A)	{I}
 0001 ( 174)		CONST	R1(P)[0..0]	<-	CG920(57:0 'flood' A)	{I}
 0002 ( 173)		JUMP		<-		{}
 		==> 3
-L3: <= D-1: (2) Head P358 C:/projects/c64/xonix-dev/xonix/xonix.c
+L3: <= D-1: (2) Head P358 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 173)		CONST	R2(I)[0..0]	<-	CI:0	{}
 0001 ( 174)		JUMP		<-		{}
 		==> 7
-L7: <= D-1: (2) Head P357 C:/projects/c64/xonix-dev/xonix/xonix.c
+L7: <= D-1: (2) Head P357 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 174)		LEAI	R3(P)+0 {V(6 'grid' A)} [0..919]	<-	R0(P)+0 {V(6 'grid' A)} [0..880], R2(I)[0..39]	{}
 0001 ( 174)		LOADI1	R4(C)[0..3]	<-	R3(PF)+0 {V(6 'grid' A)} [0..919]	{}
 0002 ( 174)		LEAI	R3(P)+0 {V(57 'flood' A)} [0..919]	<-	R1(P)+0 {V(57 'flood' A)} [0..880], R2(I)[0..39]	{}
@@ -2163,19 +2163,19 @@ L7: <= D-1: (2) Head P357 C:/projects/c64/xonix-dev/xonix/xonix.c
 0006 ( 173)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 7
 		==> 4
-L4: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 174)		LEAG	R0(P)[40..880]	<-	R0(PF)[0..880], CI:40	{}
 0001 ( 174)		LEAG	R1(P)[40..880]	<-	R1(PF)[0..880], CI:40	{}
 0002 ( 172)		RELOP20	R2(B)[0..1]	<-	R1(P)[40..880], V(57 'flood' A)+920 	{}
 0003 ( 172)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 3
 		==> 1
-L1: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L1: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 220)		CONST	R2(I)[0..0]	<-	CI:0	{}
 0001 ( 241)		LOADZ2	R5(P)	<-	V(4 '')+0 	{S}
 0002 ( 199)		JUMP		<-		{}
 		==> 12
-L12: <= D-1: (2) Head P356 C:/projects/c64/xonix-dev/xonix/xonix.c
+L12: <= D-1: (2) Head P356 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 199)		STOREG2		<-	V(56 'flood_sp')+0 , CI:0	{}
 0001 ( 221)		BINOP16	R0(I)[0..24]	<-	R2(I)[0..3], CI:3	{}
 0002 ( 221)		BINOP1	R0(I)[21..45]	<-	R0(IF)[0..24], CI:21	{S}
@@ -2188,13 +2188,13 @@ L12: <= D-1: (2) Head P356 C:/projects/c64/xonix-dev/xonix/xonix.c
 0009 ( 200)		BRANCH		<-	R0(BF)	{}
 		==> 210
 		==> 13
-L210: <= D-1: (2) Head P355 C:/projects/c64/xonix-dev/xonix/xonix.c
+L210: <= D-1: (2) Head P355 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 204)		LOADG2	R0(I)[-32768..32767]	<-	V(56 'flood_sp')+0 	{}
 0001 ( 204)		RELOP23	R1(B)[0..1]	<-	R0(I)[-32768..32767], CI:0	{}
 0002 ( 204)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 21
 		==> 13
-L21: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L21: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 205)		BINOP1	R1(I)[0..919]	<-	R0(I)[1..920], CI:-1	{}
 0001 ( 205)		STOREG2		<-	V(56 'flood_sp')+0 , R1(IF)[0..919]	{}
 0002 ( 206)		LEAG	R1(P)[0..919]	<-	V(58 'stack_x' A)+-1 , R0(I)[1..920]	{}
@@ -2221,89 +2221,89 @@ L21: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0017 ( 212)		CALLN		<-	V(17 'push_flood_cell')+0 	{}
 0018 ( 204)		JUMP		<-		{}
 		==> 210
-L13: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L13: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 220)		BINOP1	R2(I)[1..4]	<-	R2(IF)[0..3], CI:1	{}
 0001 ( 220)		RELOP28	R0(B)[0..1]	<-	R2(I)[1..4], CI:4	{}
 0002 ( 220)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 12
 		==> 10
-L10: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L10: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 232)		CONST	R0(P)[0..0]	<-	CG920(57:0 'flood' A)	{I}
 0001 ( 231)		CONST	R1(P)[0..0]	<-	CG920(6:0 'grid' A)	{I}
 0002 ( 230)		JUMP		<-		{}
 		==> 25
-L25: <= D-1: (2) Head P354 C:/projects/c64/xonix-dev/xonix/xonix.c
+L25: <= D-1: (2) Head P354 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 230)		CONST	R2(I)[0..0]	<-	CI:0	{}
 0001 ( 231)		JUMP		<-		{}
 		==> 29
-L29: <= D-1: (2) Head P353 C:/projects/c64/xonix-dev/xonix/xonix.c
+L29: <= D-1: (2) Head P353 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 231)		LEAI	R3(P)+0 {V(6 'grid' A)} [0..919]	<-	R1(P)+0 {V(6 'grid' A)} [0..880], R2(I)[0..39]	{}
 0001 ( 231)		LOADI1	R4(C)[0..3]	<-	R3(P)+0 {V(6 'grid' A)} [0..919]	{}
 0002 ( 231)		RELOP19	R6(B)[0..1]	<-	R4(C)[0..3], CC:2	{}
 0003 ( 231)		BRANCH		<-	R6(BF)[0..1]	{}
 		==> 32
 		==> 35
-L32: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L32: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 233)		STOREI1		<-	R3(PF)+0 {V(6 'grid' A)} [0..919], CC:1	{}
 0001 ( 230)		JUMP		<-		{}
 		==> 28
-L28: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L28: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 230)		BINOP1	R2(I)[1..40]	<-	R2(IF)[0..39], CI:1	{}
 0001 ( 230)		RELOP28	R3(B)[0..1]	<-	R2(I)[1..40], CI:40	{}
 0002 ( 230)		BRANCH		<-	R3(BF)[0..1]	{}
 		==> 29
 		==> 26
-L26: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L26: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 232)		LEAG	R0(P)[40..880]	<-	R0(PF)[0..880], CI:40	{}
 0001 ( 231)		LEAG	R1(P)[40..880]	<-	R1(PF)[0..880], CI:40	{}
 0002 ( 229)		RELOP20	R2(B)[0..1]	<-	R1(P)[40..880], V(6 'grid' A)+920 	{}
 0003 ( 229)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 25
 		==> 23
-L23: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L23: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 243)		STOREC2		<-	V(0 '')+0 , R5(P)	{}
 0001 ( 243)		CALLN		<-	V(3 'update_claimed_pct')+0 	{}
 0002 ( 244)		STOREC2		<-	V(2 '')+0 , R5(PF)	{}
 0003 ( 244)		CALLN		<-	V(4 'draw_grid')+0 	{}
 0004 ( 245)		RET		<-		{}
-L35: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L35: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 232)		BRANCH		<-	R4(CF)[0..3]	{}
 		==> 28
 		==> 36
-L36: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L36: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 232)		LEAI	R4(P)+0 {V(57 'flood' A)} [0..919]	<-	R0(P)+0 {V(57 'flood' A)} [0..880], R2(I)[0..39]	{}
 0001 ( 232)		LOADI1	R4(C)[0..3]	<-	R4(PF)+0 {V(57 'flood' A)} [0..919]	{}
 0002 ( 232)		BRANCH		<-	R4(CF)[0..3]	{}
 		==> 28
 		==> 32
 --------------------------------------------------------------------
-push_flood_cell: C:/projects/c64/xonix-dev/xonix/xonix.c:179
+push_flood_cell: C:/projects/c64-dev/xonix-dev/xonix/xonix.c:179
 $00 R0(I), $00 R1(I), $00 R2(I), $00 R3(I), $00 R4(B), 
-L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 180)		LOADZ2	R0(I)[-32768..32767]	<-	V(0 '')+0 	{S}
 0001 ( 180)		RELOP24	R1(B)[0..1]	<-	R0(I)[-32768..32767], CI:0	{S}
 0002 ( 180)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 1
 		==> 6
-L1: <= D-1: (6)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L1: <= D-1: (6)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 182)		RETV		<-	CB:0	{}
-L6: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L6: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 180)		RELOP27	R1(B)[0..1]	<-	R0(I)[0..32767], CI:39	{S}
 0001 ( 180)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 1
 		==> 5
-L5: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L5: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 181)		LOADZ2	R1(I)[-32768..32767]	<-	V(2 '')+0 	{S}
 0001 ( 181)		RELOP24	R2(B)[0..1]	<-	R1(I)[-32768..32767], CI:0	{S}
 0002 ( 181)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 1
 		==> 4
-L4: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 181)		RELOP27	R2(B)[0..1]	<-	R1(I)[0..32767], CI:22	{S}
 0001 ( 181)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 1
 		==> 3
-L3: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L3: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 184)		BINOP3	R2(I)[0..880]	<-	R1(I)[0..22], CI:40	{S}
 0001 ( 184)		LEAG	R2(P)[0..880]	<-	V(57 'flood' A)+0 , R2(IF)[0..880]	{S}
 0002 ( 184)		LEAI	R2(P)+0 {V(57 'flood' A)} [0..919]	<-	R2(PF)+0 {V(57 'flood' A)} [0..880], R0(I)[0..39]	{S}
@@ -2311,13 +2311,13 @@ L3: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0004 ( 184)		BRANCH		<-	R3(CF)[0..3]	{}
 		==> 1
 		==> 11
-L11: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L11: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 184)		LOADG2	R3(I)[-32768..32767]	<-	V(56 'flood_sp')+0 	{}
 0001 ( 184)		RELOP21	R4(B)[0..1]	<-	R3(I)[-32768..32767], CI:920	{}
 0002 ( 184)		BRANCH		<-	R4(BF)[0..1]	{}
 		==> 1
 		==> 10
-L10: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L10: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 188)		STOREI1		<-	R2(PF)+0 {V(57 'flood' A)} [0..919], CC:3	{}
 0001 ( 189)		LEAG	R2(P)[0..919]	<-	V(58 'stack_x' A)+0 , R3(I)[0..919]	{}
 0002 ( 189)		STOREI1		<-	R2(PF)+0 {V(58 'stack_x' A)} [0..919], R0(CF)[0..39]	{}
@@ -2327,14 +2327,14 @@ L10: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0006 ( 191)		STOREG2		<-	V(56 'flood_sp')+0 , R3(IF)[1..920]	{}
 0007 ( 192)		RETV		<-	CB:1	{}
 --------------------------------------------------------------------
-step_enemies: C:/projects/c64/xonix-dev/xonix/xonix.c:387
+step_enemies: C:/projects/c64-dev/xonix-dev/xonix/xonix.c:387
 $00 R0(I), $02 R1(I), $04 R2(I), $00 R3(P), $05 R4(P), $07 R5(I), $09 R6(I), $00 R7(B), 
-L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 392)		CONST	R2(I)[0..0]	<-	CI:0	{}
 0001 ( 393)		LOADZ2	R3(P)	<-	V(4 '')+0 	{IS}
 0002 ( 393)		JUMP		<-		{}
 		==> 2
-L2: <= D-1: (2) Head P145 C:/projects/c64/xonix-dev/xonix/xonix.c
+L2: <= D-1: (2) Head P145 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 393)		BINOP16	R0(I)[0..24]	<-	R2(I)[0..3], CI:3	{}
 0001 ( 393)		BINOP1	R0(I)[21..45]	<-	R0(IF)[0..24], CI:21	{S}
 0002 ( 393)		LEAI	R4(P)+0	<-	R3(P)+0, R0(IF)[21..45]	{}
@@ -2350,11 +2350,11 @@ L2: <= D-1: (2) Head P145 C:/projects/c64/xonix-dev/xonix/xonix.c
 000c (  66)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 9
 		==> 13
-L9: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L9: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  70)		CONST	R0(C)[43..43]	<-	CI:43	{}
 0001 (  70)		JUMP		<-		{}
 		==> 6
-L6: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L6: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  61)		CALLN		<-	V(5 'gotoxy')+0 	{}
 0001 ( 340)		STOREC1		<-	V(0 '')+0 , R0(CF)[32..43]	{}
 0002 ( 340)		CALLN		<-	V(6 'putpch')+0 	{}
@@ -2368,20 +2368,20 @@ L6: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 000a ( 397)		BRANCH		<-	R7(BF)	{}
 		==> 19
 		==> 21
-L19: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L19: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 398)		UNOP11	R0(I)[-32767..32768]	<-	R0(IF)[-32768..32767]	{}
 0001 ( 399)		BINOP1	R5(I)	<-	R0(I)[-32767..32768], R1(IF)[-32768..32767]	{}
 0002 ( 398)		STOREI2		<-	R4(P)+4, R0(IF)[-32767..32768]	{}
 0003 ( 397)		JUMP		<-		{}
 		==> 21
-L21: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L21: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 401)		STOREC2		<-	V(0 '')+0 , R5(I)	{}
 0001 ( 401)		STOREC2		<-	V(2 '')+0 , R6(I)[-32768..32767]	{}
 0002 ( 401)		CALLN	R0(B)	<-	V(19 'enemy_blocked_at')+0 	{E}
 0003 ( 401)		BRANCH		<-	R0(BF)	{}
 		==> 24
 		==> 22
-L24: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L24: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 406)		LOADI2	R5(I)[-32768..32767]	<-	R4(P)+0	{}
 0001 ( 406)		STOREC2		<-	V(0 '')+0 , R5(I)[-32768..32767]	{}
 0002 ( 405)		LOADI2	R0(I)[-32768..32767]	<-	R4(P)+6	{}
@@ -2391,20 +2391,20 @@ L24: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0006 ( 406)		BRANCH		<-	R7(BF)	{}
 		==> 25
 		==> 27
-L25: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L25: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 407)		UNOP11	R0(I)[-32767..32768]	<-	R0(IF)[-32768..32767]	{}
 0001 ( 408)		BINOP1	R1(I)	<-	R0(I)[-32767..32768], R6(IF)[-32768..32767]	{}
 0002 ( 407)		STOREI2		<-	R4(P)+6, R0(IF)[-32767..32768]	{}
 0003 ( 406)		JUMP		<-		{}
 		==> 27
-L27: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L27: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 410)		STOREC2		<-	V(0 '')+0 , R5(I)[-32768..32767]	{}
 0001 ( 410)		STOREC2		<-	V(2 '')+0 , R1(I)	{}
 0002 ( 410)		CALLN	R0(B)	<-	V(19 'enemy_blocked_at')+0 	{E}
 0003 ( 410)		BRANCH		<-	R0(BF)	{}
 		==> 30
 		==> 28
-L30: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L30: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  61)		STOREC1		<-	V(0 '')+0 , R5(C)[0..40]	{}
 0001 ( 414)		LOADI2	R0(I)[0..22]	<-	R4(PF)+2	{}
 0002 (  61)		STOREC1		<-	V(1 '')+0 , R0(C)[0..22]	{}
@@ -2416,11 +2416,11 @@ L30: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0008 ( 414)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 31
 		==> 34
-L31: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L31: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 416)		STOREI1		<-	R3(P)+1, CB:1	{}
 0001 ( 414)		JUMP		<-		{}
 		==> 33
-L33: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L33: <= D-1: (3)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  61)		CALLN		<-	V(5 'gotoxy')+0 	{}
 0001 ( 340)		STOREC1		<-	V(0 '')+0 , CC:79	{}
 0002 ( 340)		CALLN		<-	V(6 'putpch')+0 	{}
@@ -2429,73 +2429,73 @@ L33: <= D-1: (3)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
 0005 ( 392)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 2
 		==> 4
-L4: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 421)		RET		<-		{}
-L34: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L34: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 415)		LOADI2	R1(I)[-32768..32767]	<-	R3(P)+12	{}
 0001 ( 415)		RELOP19	R1(B)[0..1]	<-	R5(IF)[0..40], R1(IF)[-32768..32767]	{}
 0002 ( 415)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 35
 		==> 33
-L35: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L35: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 415)		LOADI2	R1(I)[-32768..32767]	<-	R3(P)+14	{}
 0001 ( 415)		RELOP19	R0(B)[0..1]	<-	R0(IF)[0..22], R1(IF)[-32768..32767]	{}
 0002 ( 415)		BRANCH		<-	R0(BF)[0..1]	{}
 		==> 31
 		==> 33
-L28: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L28: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 411)		STOREI2		<-	R4(P)+2, R1(IF)	{}
 0001 ( 410)		JUMP		<-		{}
 		==> 30
-L22: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L22: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 402)		STOREI2		<-	R4(P)+0, R5(IF)	{}
 0001 ( 401)		JUMP		<-		{}
 		==> 24
-L13: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L13: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  66)		RELOP28	R1(B)[0..1]	<-	R0(C)[0..3], CC:2	{}
 0001 (  66)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 15
 		==> 11
-L15: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L15: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  66)		BRANCH		<-	R0(CF)[0..1]	{}
 		==> 8
 		==> 11
-L8: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L8: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  68)		CONST	R0(C)[35..35]	<-	CI:35	{}
 0001 (  68)		JUMP		<-		{}
 		==> 6
-L11: <= D-1: (2)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L11: <= D-1: (2)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 (  74)		CONST	R0(C)[32..32]	<-	CI:32	{}
 0001 (  74)		JUMP		<-		{}
 		==> 6
 --------------------------------------------------------------------
-enemy_blocked_at: C:/projects/c64/xonix-dev/xonix/xonix.c:379
+enemy_blocked_at: C:/projects/c64-dev/xonix-dev/xonix/xonix.c:379
 $00 R0(I), $00 R1(I), $00 R2(B), 
-L0: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 380)		LOADZ2	R0(I)[-32768..32767]	<-	V(0 '')+0 	{S}
 0001 ( 380)		RELOP24	R1(B)[0..1]	<-	R0(I)[-32768..32767], CI:0	{S}
 0002 ( 380)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 1
 		==> 6
-L1: <= D-1: (4)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L1: <= D-1: (4)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 382)		RETV		<-	CB:1	{}
-L6: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L6: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 380)		RELOP27	R1(B)[0..1]	<-	R0(I)[0..32767], CI:39	{S}
 0001 ( 380)		BRANCH		<-	R1(BF)[0..1]	{}
 		==> 1
 		==> 5
-L5: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L5: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 381)		LOADZ2	R1(I)[-32768..32767]	<-	V(2 '')+0 	{S}
 0001 ( 381)		RELOP24	R2(B)[0..1]	<-	R1(I)[-32768..32767], CI:0	{S}
 0002 ( 381)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 1
 		==> 4
-L4: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 381)		RELOP27	R2(B)[0..1]	<-	R1(I)[0..32767], CI:22	{S}
 0001 ( 381)		BRANCH		<-	R2(BF)[0..1]	{}
 		==> 1
 		==> 3
-L3: <= D-1: (1)  P-1 C:/projects/c64/xonix-dev/xonix/xonix.c
+L3: <= D-1: (1)  P-1 C:/projects/c64-dev/xonix-dev/xonix/xonix.c
 0000 ( 384)		BINOP3	R1(I)[0..880]	<-	R1(IF)[0..22], CI:40	{S}
 0001 ( 384)		LEAG	R1(P)[0..880]	<-	V(6 'grid' A)+0 , R1(IF)[0..880]	{S}
 0002 ( 384)		LEAI	R1(P)+0 {V(6 'grid' A)} [0..919]	<-	R1(PF)+0 {V(6 'grid' A)} [0..880], R0(IF)[0..39]	{S}
