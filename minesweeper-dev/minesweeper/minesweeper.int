@@ -1,0 +1,1052 @@
+--------------------------------------------------------------------
+main: C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c:234
+$00 R0(I), $02 R1(P), $04 R2(I), $00 R3(I), $00 R4(I), $00 R5(I), $06 R6(P), $00 R7(C), $08 R8(C), $00 R9(B), $00 R10(B), $09 R11(C), $0a R12(B), 
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 235)		STOREA1		<-	V(-1 '')+53280 , CC:11	{V}
+0001 ( 236)		STOREA1		<-	V(-1 '')+53281 , CC:0	{V}
+0002 ( 250)		JUMP		<-		{}
+		==> 274
+L274: <= D-1: (3) Head P468 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 250)		CALLN		<-	V(1 'clear_screen')+0 	{E}
+0001 ( 251)		CALLN		<-	V(2 'seed_rng')+0 	{}
+0002 ( 252)		CALLN		<-	V(3 'init_game')+0 	{}
+0003 ( 242)		JUMP		<-		{}
+		==> 2
+L2: <= D-1: (11) Head P467 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 242)		CALLN		<-	V(4 'draw_hud')+0 	{E}
+0001 ( 174)		CONST	R7(C)[0..0]	<-	CI:0	{}
+0002 (  33)		CONST	R0(I)[0..0]	<-	CI:0	{I}
+0003 (  36)		CONST	R1(P)[1279..1279]	<-	CA0(-1:1279 '')	{I}
+0004 ( 177)		LOADG1	R11(C)[0..255]	<-	V(15 'cx')+0 	{I}
+0005 ( 180)		LOADG1	R8(C)[0..255]	<-	V(17 'game_over')+0 	{I}
+0006 (  33)		JUMP		<-		{}
+		==> 7
+L7: <= D-1: (2) Head P466 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  33)		MOVE	R2(I)[0..90]	<-	R0(I)[0..90]	{}
+0001 (  33)		CONST	R3(I)[0..0]	<-	CI:0	{}
+0002 ( 177)		JUMP		<-		{}
+		==> 11
+L11: <= D-1: (2) Head P465 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 177)		RELOP19	R4(B)[0..1]	<-	R3(C)[0..9], R11(C)[0..255]	{}
+0001 ( 177)		BRANCH		<-	R4(BF)[0..1]	{}
+		==> 19
+		==> 17
+L19: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 177)		LOADG1	R4(C)[0..255]	<-	V(16 'cy')+0 	{}
+0001 ( 177)		RELOP19	R4(B)[0..1]	<-	R7(C)[0..9], R4(CF)[0..255]	{}
+0002 ( 177)		BRANCH		<-	R4(BF)[0..1]	{}
+		==> 16
+		==> 17
+L16: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 177)		CONST	R9(B)[1..1]	<-	CI:1	{}
+0001 ( 177)		JUMP		<-		{}
+		==> 18
+L18: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 178)		CONST	R4(C)[160..160]	<-	CI:160	{}
+0001 ( 179)		CONST	R5(C)[15..15]	<-	CI:15	{}
+0002 ( 180)		RELOP20	R12(B)[0..1]	<-	R8(C)[0..255], CC:0	{I}
+0003 ( 180)		BRANCH		<-	R12(B)[0..1]	{}
+		==> 23
+		==> 21
+L23: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 180)		LEAG	R6(P)[0..99]	<-	V(12 'mine' A)+0 , R2(I)[0..99]	{}
+0001 ( 180)		LOADI1	R6(C)[0..255]	<-	R6(PF)+0 {V(12 'mine' A)} [0..99]	{}
+0002 ( 180)		BRANCH		<-	R6(CF)[0..255]	{}
+		==> 20
+		==> 21
+L20: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 182)		LOADG1	R4(C)[0..255]	<-	V(18 'won')+0 	{}
+0001 ( 182)		BRANCH		<-	R4(CF)[0..255]	{}
+		==> 181
+		==> 182
+L181: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 182)		CONST	R5(I)[5..5]	<-	CI:5	{}
+0001 ( 182)		JUMP		<-		{}
+		==> 183
+L183: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 181)		CONST	R4(C)[42..42]	<-	CI:42	{}
+0001 ( 195)		BRANCH		<-	R9(CF)[0..1]	{}
+		==> 50
+		==> 52
+L50: <= D-1: (10)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 196)		CONV37	R4(I)[0..255]	<-	R4(CF)[26..303]	{}
+0001 ( 196)		BINOP10	R4(I)[0..255]	<-	R4(IF)[0..255], CI:128	{}
+0002 ( 197)		CONST	R5(C)[1..1]	<-	CI:1	{}
+0003 ( 195)		JUMP		<-		{}
+		==> 52
+L52: <= D-1: (11)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  37)		LEAI	R6(P)+0 {V(-1 'ABS')} [1279..1648]	<-	R1(P)+0 {V(-1 'ABS')} [1279..1639], R3(I)[0..9]	{}
+0001 (  37)		STOREI1		<-	R6(P)+0 {V(-1 'ABS')} [1279..1648], R4(CF)[0..303]	{}
+0002 (  38)		STOREI1		<-	R6(PF)+54272 {V(-1 'ABS')} [1279..1648], R5(CF)[1..15]	{}
+0003 (  33)		BINOP1	R2(I)[1..100]	<-	R2(IF)[0..99], CI:1	{}
+0004 (  33)		BINOP1	R3(I)[1..10]	<-	R3(IF)[0..9], CI:1	{}
+0005 ( 175)		RELOP28	R4(B)[0..1]	<-	R3(I)[1..10], CI:10	{}
+0006 ( 175)		BRANCH		<-	R4(BF)[0..1]	{}
+		==> 11
+		==> 8
+L8: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  33)		BINOP1	R0(I)[10..100]	<-	R0(IF)[0..90], CI:10	{}
+0001 (  36)		LEAA	R1(P)[1319..1639]	<-	R1(PF)[1279..1639], CI:40	{}
+0002 ( 174)		BINOP1	R7(C)[1..10]	<-	R7(CF)[0..9], CI:1	{}
+0003 ( 174)		RELOP28	R2(B)[0..1]	<-	R7(C)[1..10], CC:10	{}
+0004 ( 174)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 7
+		==> 261
+L261: <= D-1: (2) Head P464 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 244)		CALLN	R0(C)	<-	V(6 'kbhit')+0 	{}
+0001 ( 244)		BRANCH		<-	R0(CF)	{}
+		==> 56
+		==> 55
+L56: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 247)		CALLN	R2(C)	<-	V(7 'getch')+0 	{}
+0001 ( 248)		CONV37	R0(I)[0..255]	<-	R2(C)	{}
+0002 ( 248)		LOADG2	R1(I)[0..65535]	<-	V(6 'rng_mix')+0 	{}
+0003 ( 248)		BINOP10	R0(I)	<-	R1(IF)[0..65535], R0(IF)[0..255]	{}
+0004 ( 248)		STOREG2		<-	V(6 'rng_mix')+0 , R0(IF)	{}
+0005 ( 249)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:114	{}
+0006 ( 249)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 274
+		==> 60
+L60: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 249)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:82	{}
+0001 ( 249)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 274
+		==> 59
+L59: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 255)		BRANCH		<-	R12(BF)[0..1]	{}
+		==> 2
+		==> 64
+L64: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 256)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:119	{}
+0001 ( 256)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 69
+		==> 73
+L69: <= D-1: (5)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 256)		LOADG1	R0(C)[0..255]	<-	V(16 'cy')+0 	{}
+0001 ( 256)		RELOP27	R1(B)[0..1]	<-	R0(C)[0..255], CC:0	{}
+0002 ( 256)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 66
+		==> 67
+L66: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 256)		BINOP1	R0(C)[0..254]	<-	R0(CF)[1..255], CI:-1	{}
+0001 ( 256)		JUMP		<-		{}
+		==> 275
+L275: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 257)		STOREG1		<-	V(16 'cy')+0 , R0(CF)[0..254]	{}
+0001 ( 257)		JUMP		<-		{}
+		==> 2
+L67: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 257)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:115	{}
+0001 ( 257)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 77
+		==> 81
+L77: <= D-1: (5)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 257)		LOADG1	R0(C)[0..255]	<-	V(16 'cy')+0 	{}
+0001 ( 257)		RELOP28	R1(B)[0..1]	<-	R0(C)[0..255], CC:9	{}
+0002 ( 257)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 74
+		==> 75
+L74: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 257)		BINOP1	R0(C)[1..9]	<-	R0(CF)[0..8], CI:1	{}
+0001 ( 257)		JUMP		<-		{}
+		==> 275
+L75: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 258)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:97	{}
+0001 ( 258)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 85
+		==> 89
+L85: <= D-1: (5)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 258)		RELOP27	R0(B)[0..1]	<-	R11(C)[0..255], CC:0	{}
+0001 ( 258)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 82
+		==> 83
+L82: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 258)		BINOP1	R0(C)[0..254]	<-	R11(CF)[1..255], CI:-1	{}
+0001 ( 258)		JUMP		<-		{}
+		==> 276
+L276: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 259)		STOREG1		<-	V(15 'cx')+0 , R0(CF)[0..254]	{}
+0001 ( 259)		JUMP		<-		{}
+		==> 2
+L83: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 259)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:100	{}
+0001 ( 259)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 93
+		==> 97
+L93: <= D-1: (5)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 259)		RELOP28	R0(B)[0..1]	<-	R11(C)[0..255], CC:9	{}
+0001 ( 259)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 90
+		==> 91
+L90: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 259)		BINOP1	R0(C)[1..9]	<-	R11(CF)[0..8], CI:1	{}
+0001 ( 259)		JUMP		<-		{}
+		==> 276
+L91: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 260)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:102	{}
+0001 ( 260)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 98
+		==> 101
+L98: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 261)		LOADG1	R0(C)[0..9]	<-	V(16 'cy')+0 	{}
+0001 (  33)		CONV37	R0(I)[0..9]	<-	R0(CF)[0..9]	{}
+0002 (  33)		BINOP3	R0(I)[0..90]	<-	R0(IF)[0..9], CI:10	{}
+0003 (  33)		CONV37	R1(I)[0..99]	<-	R11(CF)[0..99]	{}
+0004 (  33)		BINOP1	R0(I)[0..99]	<-	R1(IF)[0..99], R0(IF)[0..90]	{}
+0005 ( 262)		LEAG	R0(P)[0..99]	<-	V(13 'state' A)+0 , R0(IF)[0..99]	{}
+0006 ( 262)		LOADI1	R1(C)[0..255]	<-	R0(P)+0 {V(13 'state' A)} [0..99]	{}
+0007 ( 262)		BRANCH		<-	R1(C)[0..255]	{}
+		==> 105
+		==> 104
+L105: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 265)		RELOP19	R1(B)[0..1]	<-	R1(CF)[0..255], CC:2	{}
+0001 ( 265)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 107
+		==> 2
+L107: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 266)		STOREI1		<-	R0(PF)+0 {V(13 'state' A)} [0..99], CC:0	{}
+0001 ( 267)		LOADG1	R0(C)[0..255]	<-	V(19 'flags_used')+0 	{}
+0002 ( 267)		RELOP27	R1(B)[0..1]	<-	R0(C)[0..255], CC:0	{}
+0003 ( 267)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 110
+		==> 2
+L110: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 267)		BINOP1	R0(C)[0..254]	<-	R0(CF)[1..255], CI:-1	{}
+0001 ( 267)		JUMP		<-		{}
+		==> 277
+L277: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 267)		STOREG1		<-	V(19 'flags_used')+0 , R0(CF)	{}
+0001 ( 267)		JUMP		<-		{}
+		==> 2
+L104: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 263)		STOREI1		<-	R0(PF)+0 {V(13 'state' A)} [0..99], CC:2	{}
+0001 ( 264)		LOADG1	R0(C)[0..255]	<-	V(19 'flags_used')+0 	{}
+0002 ( 264)		BINOP1	R0(C)	<-	R0(CF)[0..255], CI:1	{}
+0003 ( 262)		JUMP		<-		{}
+		==> 277
+L101: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 260)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:70	{}
+0001 ( 260)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 98
+		==> 99
+L99: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 269)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:103	{}
+0001 ( 269)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 113
+		==> 116
+L113: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 270)		LOADG1	R2(C)[0..9]	<-	V(16 'cy')+0 	{}
+0001 (  33)		CONV37	R0(I)[0..9]	<-	R2(C)[0..9]	{}
+0002 (  33)		BINOP3	R0(I)[0..90]	<-	R0(IF)[0..9], CI:10	{}
+0003 (  33)		CONV37	R1(I)[0..99]	<-	R11(C)[0..99]	{}
+0004 (  33)		BINOP1	R0(I)[0..99]	<-	R1(IF)[0..99], R0(IF)[0..90]	{}
+0005 ( 271)		LEAG	R1(P)[0..99]	<-	V(13 'state' A)+0 , R0(I)[0..99]	{}
+0006 ( 271)		LOADI1	R3(C)[0..255]	<-	R1(P)+0 {V(13 'state' A)} [0..99]	{}
+0007 ( 271)		BRANCH		<-	R3(CF)[0..255]	{}
+		==> 2
+		==> 119
+L119: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 272)		LEAG	R0(P)[0..99]	<-	V(12 'mine' A)+0 , R0(IF)[0..99]	{}
+0001 ( 272)		LOADI1	R0(C)[0..255]	<-	R0(PF)+0 {V(12 'mine' A)} [0..99]	{}
+0002 ( 272)		BRANCH		<-	R0(CF)[0..255]	{}
+		==> 122
+		==> 123
+L122: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 273)		STOREI1		<-	R1(PF)+0 {V(13 'state' A)} [0..99], CC:1	{}
+0001 ( 274)		STOREG1		<-	V(17 'game_over')+0 , CC:1	{}
+0002 ( 275)		STOREG1		<-	V(18 'won')+0 , CC:0	{}
+0003 ( 272)		JUMP		<-		{}
+		==> 2
+L123: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 277)		STOREC1		<-	V(0 '')+0 , R11(CF)[0..99]	{}
+0001 ( 277)		STOREC1		<-	V(1 '')+0 , R2(CF)[0..9]	{}
+0002 ( 277)		CALLN		<-	V(8 'reveal_flood')+0 	{}
+0003 ( 278)		CALLN		<-	V(9 'check_win')+0 	{}
+0004 ( 272)		JUMP		<-		{}
+		==> 2
+L116: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 269)		RELOP19	R0(B)[0..1]	<-	R2(CF), CC:71	{}
+0001 ( 269)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 113
+		==> 2
+L97: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 259)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:68	{}
+0001 ( 259)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 93
+		==> 96
+L96: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 259)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:108	{}
+0001 ( 259)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 93
+		==> 95
+L95: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 259)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:76	{}
+0001 ( 259)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 93
+		==> 94
+L94: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 259)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:29	{}
+0001 ( 259)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 93
+		==> 91
+L89: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 258)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:65	{}
+0001 ( 258)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 85
+		==> 88
+L88: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 258)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:106	{}
+0001 ( 258)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 85
+		==> 87
+L87: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 258)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:74	{}
+0001 ( 258)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 85
+		==> 86
+L86: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 258)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:157	{}
+0001 ( 258)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 85
+		==> 83
+L81: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 257)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:83	{}
+0001 ( 257)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 77
+		==> 80
+L80: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 257)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:107	{}
+0001 ( 257)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 77
+		==> 79
+L79: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 257)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:75	{}
+0001 ( 257)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 77
+		==> 78
+L78: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 257)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:17	{}
+0001 ( 257)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 77
+		==> 75
+L73: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 256)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:87	{}
+0001 ( 256)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 69
+		==> 72
+L72: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 256)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:105	{}
+0001 ( 256)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 69
+		==> 71
+L71: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 256)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:73	{}
+0001 ( 256)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 69
+		==> 70
+L70: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 256)		RELOP19	R0(B)[0..1]	<-	R2(C), CC:145	{}
+0001 ( 256)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 69
+		==> 67
+L55: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 245)		LOADG2	R0(I)[0..65535]	<-	V(6 'rng_mix')+0 	{}
+0001 ( 245)		BINOP1	R0(I)	<-	R0(IF)[0..65535], CI:1	{}
+0002 ( 245)		STOREG2		<-	V(6 'rng_mix')+0 , R0(IF)	{}
+0003 ( 244)		JUMP		<-		{}
+		==> 261
+L182: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 182)		CONST	R5(I)[10..10]	<-	CI:10	{}
+0001 ( 182)		JUMP		<-		{}
+		==> 183
+L21: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 183)		LEAG	R6(P)[0..99]	<-	V(13 'state' A)+0 , R2(I)[0..99]	{}
+0001 ( 183)		LOADI1	R6(C)[0..255]	<-	R6(PF)+0 {V(13 'state' A)} [0..99]	{}
+0002 ( 183)		RELOP19	R10(B)[0..1]	<-	R6(C)[0..255], CC:1	{}
+0003 ( 183)		BRANCH		<-	R10(BF)[0..1]	{}
+		==> 24
+		==> 25
+L24: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 184)		LEAG	R4(P)[0..99]	<-	V(14 'adj' A)+0 , R2(I)[0..99]	{}
+0001 ( 184)		LOADI1	R5(C)[0..255]	<-	R4(PF)+0 {V(14 'adj' A)} [0..99]	{}
+0002 ( 184)		BRANCH		<-	R5(C)[0..255]	{}
+		==> 28
+		==> 27
+L28: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 184)		CONV37	R4(I)[0..255]	<-	R5(C)[0..255]	{}
+0001 ( 188)		BINOP1	R4(I)[48..303]	<-	R4(IF)[0..255], CI:48	{}
+0002 ( 163)		RELOP19	R6(B)[0..1]	<-	R5(C)[0..255], CC:3	{}
+0003 ( 163)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 34
+		==> 40
+L34: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 195)		BRANCH		<-	R9(CF)[0..1]	{}
+		==> 50
+		==> 204
+L204: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 189)		CONST	R5(C)[2..2]	<-	CI:2	{}
+0001 ( 195)		JUMP		<-		{}
+		==> 52
+L40: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 163)		RELOP28	R6(B)[0..1]	<-	R5(C)[0..255], CC:3	{}
+0001 ( 163)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 42
+		==> 41
+L42: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 163)		RELOP19	R6(B)[0..1]	<-	R5(C)[0..2], CC:1	{}
+0001 ( 163)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 32
+		==> 43
+L32: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 195)		BRANCH		<-	R9(CF)[0..1]	{}
+		==> 50
+		==> 205
+L205: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 189)		CONST	R5(C)[14..14]	<-	CI:14	{}
+0001 ( 195)		JUMP		<-		{}
+		==> 52
+L43: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 163)		RELOP19	R5(B)[0..1]	<-	R5(CF)[0..2], CC:2	{}
+0001 ( 163)		BRANCH		<-	R5(BF)[0..1]	{}
+		==> 33
+		==> 38
+L33: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 195)		BRANCH		<-	R9(CF)[0..1]	{}
+		==> 50
+		==> 206
+L206: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 189)		CONST	R5(C)[5..5]	<-	CI:5	{}
+0001 ( 195)		JUMP		<-		{}
+		==> 52
+L38: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 195)		BRANCH		<-	R9(CF)[0..1]	{}
+		==> 50
+		==> 207
+L207: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 189)		CONST	R5(C)[7..7]	<-	CI:7	{}
+0001 ( 195)		JUMP		<-		{}
+		==> 52
+L41: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 163)		RELOP19	R6(B)[0..1]	<-	R5(C)[3..255], CC:4	{}
+0001 ( 163)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 35
+		==> 45
+L35: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 195)		BRANCH		<-	R9(CF)[0..1]	{}
+		==> 50
+		==> 208
+L208: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 189)		CONST	R5(C)[6..6]	<-	CI:6	{}
+0001 ( 195)		JUMP		<-		{}
+		==> 52
+L45: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 163)		RELOP19	R5(B)[0..1]	<-	R5(CF)[3..255], CC:5	{}
+0001 ( 163)		BRANCH		<-	R5(BF)[0..1]	{}
+		==> 36
+		==> 38
+L36: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 195)		BRANCH		<-	R9(CF)[0..1]	{}
+		==> 50
+		==> 209
+L209: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 189)		CONST	R5(C)[8..8]	<-	CI:8	{}
+0001 ( 195)		JUMP		<-		{}
+		==> 52
+L27: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 185)		CONST	R4(C)[32..32]	<-	CI:32	{}
+0001 ( 195)		BRANCH		<-	R9(CF)[0..1]	{}
+		==> 50
+		==> 210
+L210: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 186)		CONST	R5(C)[11..11]	<-	CI:11	{}
+0001 ( 195)		JUMP		<-		{}
+		==> 52
+L25: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 191)		RELOP19	R6(B)[0..1]	<-	R6(CF)[0..255], CC:2	{}
+0001 ( 191)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 47
+		==> 22
+L47: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 192)		CONST	R4(C)[26..26]	<-	CI:26	{}
+0001 ( 193)		CONST	R5(C)[7..7]	<-	CI:7	{}
+0002 ( 195)		BRANCH		<-	R9(CF)[0..1]	{}
+		==> 50
+		==> 52
+L22: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 195)		BRANCH		<-	R9(CF)[0..1]	{}
+		==> 50
+		==> 52
+L17: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 177)		CONST	R9(B)[0..0]	<-	CI:0	{}
+0001 ( 177)		JUMP		<-		{}
+		==> 18
+--------------------------------------------------------------------
+clear_screen: C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c:227
+$00 R0(P), $00 R1(B), 
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 230)		CONST	R0(P)[1024..1024]	<-	CA0(-1:1024 '')	{}
+0001 ( 230)		JUMP		<-		{}
+		==> 2
+L2: <= D-1: (2) Head P50 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 230)		STOREI1		<-	R0(P)+0 {V(-1 'ABS')} [1024..2023], CC:32	{}
+0001 ( 231)		STOREI1		<-	R0(P)+54272 {V(-1 'ABS')} [1024..2023], CC:14	{}
+0002 ( 230)		LEAA	R0(P)[1025..2023]	<-	R0(PF)[1024..2023], CI:1	{}
+0003 ( 229)		RELOP20	R1(B)[0..1]	<-	R0(P)[1025..2023], V(-1 '')+2024 	{}
+0004 ( 229)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 2
+		==> 4
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 233)		RET		<-		{}
+--------------------------------------------------------------------
+seed_rng: C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c:81
+$00 R0(I), $00 R1(I), 
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  82)		LOADA1	R1(C)[0..255]	<-	V(-1 '')+56324 	{V}
+0001 (  83)		LOADA1	R0(C)[0..255]	<-	V(-1 '')+53266 	{V}
+0002 (  84)		CONV37	R0(I)[0..255]	<-	R0(CF)[0..255]	{}
+0003 (  84)		BINOP16	R0(I)[0..65280]	<-	R0(IF)[0..255], CI:8	{}
+0004 (  84)		CONV37	R1(I)[0..255]	<-	R1(CF)[0..255]	{}
+0005 (  84)		BINOP10	R0(I)	<-	R1(IF)[0..255], R0(IF)[0..65280]	{}
+0006 (  84)		LOADG2	R1(I)[0..65535]	<-	V(6 'rng_mix')+0 	{}
+0007 (  84)		BINOP10	R0(I)	<-	R1(IF)[0..65535], R0(IF)	{}
+0008 (  85)		RELOP19	R1(B)[0..1]	<-	R0(I), CI:0	{}
+0009 (  85)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 1
+		==> 3
+L1: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/stdlib.c
+0000 ( 856)		STOREG2		<-	V(7 'seed')+0 , CI:44257	{}
+0001 (  86)		JUMP		<-		{}
+		==> 4
+L4: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  87)		RET		<-		{}
+L3: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/stdlib.c
+0000 ( 856)		STOREG2		<-	V(7 'seed')+0 , R0(IF)	{}
+0001 (  86)		JUMP		<-		{}
+		==> 4
+--------------------------------------------------------------------
+init_game: C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c:88
+$00 R0(I), $00 R1(P), $00 R2(I), $00 R3(I), $00 R4(I), $00 R5(C), $00 R6(C), $01 R7(C), 
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  90)		CONST	R2(C)[0..0]	<-	CI:0	{}
+0001 (  91)		JUMP		<-		{}
+		==> 2
+L2: <= D-1: (2) Head P567 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  91)		CONV37	R0(I)[0..99]	<-	R2(C)[0..99]	{}
+0001 (  91)		LEAG	R1(P)[0..99]	<-	V(12 'mine' A)+0 , R0(I)[0..99]	{}
+0002 (  91)		STOREI1		<-	R1(PF)+0 {V(12 'mine' A)} [0..99], CC:0	{}
+0003 (  92)		LEAG	R1(P)[0..99]	<-	V(13 'state' A)+0 , R0(I)[0..99]	{}
+0004 (  92)		STOREI1		<-	R1(PF)+0 {V(13 'state' A)} [0..99], CC:0	{}
+0005 (  93)		LEAG	R0(P)[0..99]	<-	V(14 'adj' A)+0 , R0(IF)[0..99]	{}
+0006 (  93)		STOREI1		<-	R0(PF)+0 {V(14 'adj' A)} [0..99], CC:0	{}
+0007 (  90)		BINOP1	R2(C)[1..100]	<-	R2(CF)[0..99], CI:1	{}
+0008 (  90)		RELOP28	R0(B)[0..1]	<-	R2(C)[1..100], CC:100	{}
+0009 (  90)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 2
+		==> 4
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  95)		CONST	R2(C)[0..0]	<-	CI:0	{}
+0001 (  96)		JUMP		<-		{}
+		==> 5
+L5: <= D-1: (3) Head P566 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  96)		RELOP28	R0(B)[0..1]	<-	R2(C)[0..10], CC:10	{}
+0001 (  96)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 6
+		==> 7
+L6: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/stdlib.c
+0000 ( 848)		LOADG2	R0(I)[0..65535]	<-	V(7 'seed')+0 	{}
+0001 ( 848)		BINOP16	R1(I)	<-	R0(I)[0..65535], CI:7	{}
+0002 ( 848)		BINOP10	R0(I)	<-	R1(IF), R0(IF)[0..65535]	{}
+0003 ( 849)		BINOP17	R1(I)[0..127]	<-	R0(I), CI:9	{}
+0004 ( 849)		BINOP10	R0(I)	<-	R1(IF)[0..127], R0(IF)	{}
+0005 ( 850)		BINOP16	R1(I)	<-	R0(I), CI:8	{}
+0006 ( 850)		BINOP10	R0(I)	<-	R1(IF), R0(IF)	{}
+0007 ( 850)		STOREG2		<-	V(7 'seed')+0 , R0(I)	{}
+0008 (  97)		BINOP6	R0(I)[0..99]	<-	R0(IF), CI:100	{}
+0009 (  98)		LEAG	R0(P)[0..99]	<-	V(12 'mine' A)+0 , R0(IF)[0..99]	{}
+000a (  98)		LOADI1	R1(C)[0..255]	<-	R0(P)+0 {V(12 'mine' A)} [0..99]	{}
+000b (  98)		BRANCH		<-	R1(CF)[0..255]	{}
+		==> 5
+		==> 10
+L10: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  99)		STOREI1		<-	R0(PF)+0 {V(12 'mine' A)} [0..99], CC:1	{}
+0001 ( 100)		BINOP1	R2(C)[1..10]	<-	R2(CF)[0..9], CI:1	{}
+0002 (  98)		JUMP		<-		{}
+		==> 5
+L7: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  70)		CONST	R0(I)[0..0]	<-	CI:0	{I}
+0001 (  69)		JUMP		<-		{}
+		==> 14
+L14: <= D-1: (2) Head P565 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  69)		CONST	R1(I)[0..0]	<-	CI:0	{I}
+0001 (  65)		JUMP		<-		{}
+		==> 18
+L18: <= D-1: (2) Head P564 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  65)		CONST	R5(C)[0..0]	<-	CI:0	{}
+0001 (  67)		CONST	R6(C)[-1..-1]	<-	CI:-1	{}
+0002 (  68)		JUMP		<-		{}
+		==> 23
+L23: <= D-1: (2) Head P563 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  68)		CONST	R7(C)[-1..-1]	<-	CI:-1	{}
+0001 (  70)		CONV40	R2(I)[-1..1]	<-	R6(C)[-1..1]	{I}
+0002 (  70)		BINOP1	R2(I)[-1..10]	<-	R2(IF)[-1..1], R0(I)[0..9]	{I}
+0003 (  72)		RELOP28	R3(B)[0..1]	<-	R2(C)[-1..10], CC:10	{I}
+0004 (  72)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 187
+		==> 204
+L187: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  71)		BRANCH		<-	R6(C)[-1..1]	{}
+		==> 27
+		==> 240
+L27: <= D-1: (2) Head P560 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  69)		CONV40	R3(I)[-1..1]	<-	R7(C)[-1..1]	{}
+0001 (  69)		BINOP1	R3(I)[-1..10]	<-	R3(IF)[-1..1], R1(I)[0..9]	{}
+0002 (  72)		RELOP28	R4(B)[0..1]	<-	R3(C)[-1..10], CC:10	{}
+0003 (  72)		BRANCH		<-	R4(BF)[0..1]	{}
+		==> 39
+		==> 26
+L39: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  33)		CONV37	R4(I)[0..9]	<-	R2(C)[0..9]	{}
+0001 (  33)		BINOP3	R4(I)[0..90]	<-	R4(IF)[0..9], CI:10	{}
+0002 (  33)		BINOP1	R3(I)[0..99]	<-	R4(IF)[0..90], R3(IF)[0..9]	{}
+0003 (  73)		LEAG	R3(P)[0..99]	<-	V(12 'mine' A)+0 , R3(IF)[0..99]	{}
+0004 (  73)		LOADI1	R3(C)[0..255]	<-	R3(PF)+0 {V(12 'mine' A)} [0..99]	{}
+0005 (  73)		BRANCH		<-	R3(CF)[0..255]	{}
+		==> 41
+		==> 26
+L41: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  74)		BINOP1	R5(C)[1..]	<-	R5(CF)[0..], CI:1	{}
+0001 (  68)		JUMP		<-		{}
+		==> 26
+L26: <= D-1: (3)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  68)		BINOP1	R7(C)[0..]	<-	R7(CF)[-1..1], CI:1	{}
+0001 (  68)		RELOP26	R3(B)[0..1]	<-	R7(C)[0..2], CC:1	{}
+0002 (  68)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 27
+		==> 24
+L24: <= D-1: (4)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  67)		BINOP1	R6(C)[0..]	<-	R6(CF)[-1..1], CI:1	{}
+0001 (  67)		RELOP26	R2(B)[0..1]	<-	R6(C)[0..2], CC:1	{}
+0002 (  67)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 23
+		==> 25
+L25: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  33)		CONV37	R2(I)[0..9]	<-	R0(C)[0..9]	{}
+0001 (  33)		BINOP3	R2(I)[0..90]	<-	R2(IF)[0..9], CI:10	{}
+0002 (  33)		CONV37	R3(I)[0..9]	<-	R1(C)[0..9]	{}
+0003 (  33)		BINOP1	R2(I)[0..99]	<-	R3(IF)[0..9], R2(IF)[0..90]	{}
+0004 ( 105)		LEAG	R2(P)[0..99]	<-	V(14 'adj' A)+0 , R2(IF)[0..99]	{}
+0005 ( 105)		STOREI1		<-	R2(PF)+0 {V(14 'adj' A)} [0..99], R5(CF)[0..]	{}
+0006 (  69)		BINOP1	R1(I)[1..10]	<-	R1(IF)[0..9], CI:1	{}
+0007 ( 104)		RELOP28	R2(B)[0..1]	<-	R1(I)[1..10], CI:10	{}
+0008 ( 104)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 18
+		==> 15
+L15: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  70)		BINOP1	R0(I)[1..10]	<-	R0(IF)[0..9], CI:1	{}
+0001 ( 103)		RELOP28	R1(B)[0..1]	<-	R0(I)[1..10], CI:10	{}
+0002 ( 103)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 14
+		==> 16
+L16: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 108)		STOREG1		<-	V(15 'cx')+0 , CC:0	{}
+0001 ( 109)		STOREG1		<-	V(16 'cy')+0 , CC:0	{}
+0002 ( 110)		STOREG1		<-	V(17 'game_over')+0 , CC:0	{}
+0003 ( 111)		STOREG1		<-	V(18 'won')+0 , CC:0	{}
+0004 ( 112)		STOREG1		<-	V(19 'flags_used')+0 , CC:0	{}
+0005 ( 113)		RET		<-		{}
+L240: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  69)		BINOP1	R3(I)[-1..8]	<-	CI:-1, R1(I)[0..9]	{}
+0001 (  72)		JUMP		<-		{}
+		==> 200
+L200: <= D-1: (2) Head P562 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  72)		RELOP28	R4(B)[0..1]	<-	R3(C)[-1..10], CC:10	{}
+0001 (  72)		BRANCH		<-	R4(BF)[0..1]	{}
+		==> 199
+		==> 561
+L199: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  33)		CONV37	R4(I)[0..9]	<-	R2(C)[0..9]	{}
+0001 (  33)		BINOP3	R4(I)[0..90]	<-	R4(IF)[0..9], CI:10	{}
+0002 (  33)		BINOP1	R3(I)[0..99]	<-	R4(IF)[0..90], R3(IF)[0..9]	{}
+0003 (  73)		LEAG	R3(P)[0..99]	<-	V(12 'mine' A)+0 , R3(IF)[0..99]	{}
+0004 (  73)		LOADI1	R3(C)[0..255]	<-	R3(PF)+0 {V(12 'mine' A)} [0..99]	{}
+0005 (  73)		BRANCH		<-	R3(CF)[0..255]	{}
+		==> 198
+		==> 561
+L198: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  74)		BINOP1	R5(C)[1..]	<-	R5(CF)[0..], CI:1	{}
+0001 (  68)		JUMP		<-		{}
+		==> 561
+L561: <= D-1: (4) Head P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  68)		BINOP1	R7(C)[0..]	<-	R7(CF)[-1..1], CI:1	{}
+0001 (  68)		RELOP26	R3(B)[0..1]	<-	R7(C)[0..2], CC:1	{}
+0002 (  68)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 196
+		==> 24
+L196: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  69)		CONV37	R3(I)[0..1]	<-	R7(C)[0..1]	{}
+0001 (  69)		BINOP1	R3(I)[0..10]	<-	R3(IF)[0..1], R1(I)[0..9]	{}
+0002 (  71)		BRANCH		<-	R7(C)[0..1]	{}
+		==> 200
+		==> 561
+L204: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  71)		BRANCH		<-	R6(C)[-1..1]	{}
+		==> 24
+		==> 216
+L216: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0002 (  72)		JUMP		<-		{}
+		==> 24
+--------------------------------------------------------------------
+draw_hud: C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c:203
+$04 R0(P), $00 R1(I), 
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 206)		STOREC1		<-	V(0 '')+0 , CC:12	{}
+0001 ( 206)		STOREC1		<-	V(1 '')+0 , CC:2	{}
+0002 ( 206)		STOREC1		<-	V(4 '')+0 , CC:1	{}
+0003 ( 206)		CONST	R0(P)[0..0]	<-	CG0(32:0 '')	{S}
+0004 ( 206)		STOREC2		<-	V(2 '')+0 , R0(PF)+0 {V(32 '')} [0..0]	{}
+0005 ( 206)		CALLN		<-	V(5 'poke_str')+0 	{E}
+0006 ( 207)		STOREG1		<-	V(38 'status_buf' A)+0 , CC:77	{}
+0007 ( 208)		STOREG1		<-	V(38 'status_buf' A)+1 , CC:73	{}
+0008 ( 209)		STOREG1		<-	V(38 'status_buf' A)+2 , CC:78	{}
+0009 ( 210)		STOREG1		<-	V(38 'status_buf' A)+3 , CC:69	{}
+000a ( 211)		STOREG1		<-	V(38 'status_buf' A)+4 , CC:83	{}
+000b ( 212)		STOREG1		<-	V(38 'status_buf' A)+5 , CC:58	{}
+000c ( 215)		STOREG1		<-	V(38 'status_buf' A)+8 , CC:32	{}
+000d ( 216)		STOREG1		<-	V(38 'status_buf' A)+9 , CC:32	{}
+000e ( 217)		STOREG1		<-	V(38 'status_buf' A)+10 , CC:0	{}
+000f ( 218)		STOREC1		<-	V(0 '')+0 , CC:15	{}
+0010 ( 218)		STOREC1		<-	V(1 '')+0 , CC:4	{}
+0011 ( 218)		STOREC1		<-	V(4 '')+0 , CC:7	{}
+0012 ( 205)		LOADG1	R0(C)[0..255]	<-	V(19 'flags_used')+0 	{}
+0013 ( 205)		RELOP26	R1(B)[0..1]	<-	R0(C)[0..255], CC:10	{}
+0014 ( 205)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 4
+		==> 5
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 205)		CONV37	R0(I)[0..10]	<-	R0(CF)[0..10]	{}
+0001 ( 205)		BINOP2	R0(I)[0..10]	<-	CI:10, R0(IF)[0..10]	{}
+0002 ( 205)		JUMP		<-		{}
+		==> 6
+L6: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 213)		BINOP4	R1(I)[0..1]	<-	R0(I)[0..10], CI:10	{}
+0001 ( 214)		BINOP6	R0(I)[0..9]	<-	R0(IF)[0..10], CI:10	{}
+0002 ( 213)		BINOP1	R1(I)[48..49]	<-	R1(IF)[0..1], CI:48	{}
+0003 ( 213)		STOREG1		<-	V(38 'status_buf' A)+6 , R1(CF)[48..49]	{}
+0004 ( 214)		BINOP1	R0(I)[48..57]	<-	R0(IF)[0..9], CI:48	{}
+0005 ( 214)		STOREG1		<-	V(38 'status_buf' A)+7 , R0(CF)[48..57]	{}
+0006 ( 204)		CONST	R0(P)[0..0]	<-	CG18(38:0 'status_buf' A)	{S}
+0007 ( 218)		STOREC2		<-	V(2 '')+0 , R0(PF)+0 {V(38 'status_buf' A)} [0..0]	{}
+0008 ( 218)		CALLN		<-	V(5 'poke_str')+0 	{E}
+0009 ( 220)		STOREC1		<-	V(0 '')+0 , CC:15	{}
+000a ( 220)		STOREC1		<-	V(1 '')+0 , CC:18	{}
+000b ( 219)		LOADG1	R0(C)[0..255]	<-	V(17 'game_over')+0 	{}
+000c ( 219)		BRANCH		<-	R0(CF)[0..255]	{}
+		==> 1
+		==> 2
+L1: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 220)		LOADG1	R0(C)[0..255]	<-	V(18 'won')+0 	{}
+0001 ( 220)		BRANCH		<-	R0(CF)[0..255]	{}
+		==> 7
+		==> 8
+L7: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 220)		STOREC1		<-	V(4 '')+0 , CC:5	{}
+0001 ( 220)		CONST	R0(P)[0..0]	<-	CG0(33:0 '')	{S}
+0002 ( 220)		JUMP		<-		{}
+		==> 12
+L12: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 220)		STOREC2		<-	V(2 '')+0 , R0(PF)+0 {V(34 '')} [0..0]	{}
+0001 ( 221)		CONST	R0(P)[0..0]	<-	CG0(35:0 '')	{S}
+0002 ( 219)		JUMP		<-		{}
+		==> 3
+L3: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 220)		CALLN		<-	V(5 'poke_str')+0 	{E}
+0001 ( 221)		STOREC1		<-	V(0 '')+0 , CC:15	{}
+0002 ( 221)		STOREC1		<-	V(1 '')+0 , CC:19	{}
+0003 ( 221)		STOREC2		<-	V(2 '')+0 , R0(PF)+0 {V(35 '')} [0..0]	{}
+0004 ( 221)		STOREC1		<-	V(4 '')+0 , CC:14	{}
+0005 ( 221)		CALLN		<-	V(5 'poke_str')+0 	{E}
+0006 ( 226)		RET		<-		{}
+L8: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 220)		STOREC1		<-	V(4 '')+0 , CC:10	{}
+0001 ( 220)		CONST	R0(P)[0..0]	<-	CG0(34:0 '')	{S}
+0002 ( 220)		JUMP		<-		{}
+		==> 12
+L2: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 223)		STOREC1		<-	V(4 '')+0 , CC:14	{}
+0001 ( 223)		CONST	R0(P)[0..0]	<-	CG0(36:0 '')	{S}
+0002 ( 223)		STOREC2		<-	V(2 '')+0 , R0(PF)+0 {V(36 '')} [0..0]	{}
+0003 ( 224)		CONST	R0(P)[0..0]	<-	CG0(37:0 '')	{S}
+0004 ( 219)		JUMP		<-		{}
+		==> 3
+L5: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 205)		CONST	R0(I)[0..0]	<-	CI:0	{}
+0001 ( 205)		JUMP		<-		{}
+		==> 6
+--------------------------------------------------------------------
+poke_str: C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c:40
+$00 R0(I), $00 R1(I), $02 R2(I), $00 R3(P), $00 R4(C), $00 R5(C), $00 R6(B), 
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  40)		LOADZ1	R0(C)[12..15]	<-	V(0 '')+0 	{S}
+0001 (  40)		CONV37	R0(I)[12..15]	<-	R0(CF)[12..15]	{S}
+0002 (  40)		LOADZ1	R1(C)[2..19]	<-	V(1 '')+0 	{S}
+0003 (  40)		CONV37	R1(I)[2..19]	<-	R1(CF)[2..19]	{S}
+0004 (  41)		BINOP3	R1(I)[80..760]	<-	R1(IF)[2..19], CI:40	{S}
+0005 (  41)		LEAA	R1(P)[1104..1784]	<-	V(-1 '')+1024 , R1(IF)[80..760]	{S}
+0006 (  59)		LEAI	R1(P)+0 {V(-1 'ABS')} [1116..1799]	<-	R1(PF)+0 {V(-1 'ABS')} [1104..1784], R0(IF)[12..15]	{I}
+0007 (  42)		CONST	R4(C)[0..0]	<-	CI:0	{}
+0008 (  43)		LOADZ2	R0(P)	<-	V(2 '')+0 	{IS}
+0009 (  43)		JUMP		<-		{}
+		==> 7
+L7: <= D-1: (2) Head P77 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  43)		CONV37	R2(I)[0..255]	<-	R4(C)[0..]	{}
+0001 (  43)		LEAI	R3(P)+0	<-	R0(P)+0, R2(I)[0..255]	{}
+0002 (  43)		LOADI1	R5(C)[0..255]	<-	R3(PF)+0	{}
+0003 (  43)		BRANCH		<-	R5(C)[0..255]	{}
+		==> 8
+		==> 9
+L8: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  43)		CONV37	R3(I)[0..255]	<-	R5(C)[0..255]	{}
+0001 (  46)		RELOP25	R6(B)[0..1]	<-	R5(C)[0..255], CC:65	{}
+0002 (  46)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 13
+		==> 11
+L13: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  46)		RELOP26	R6(B)[0..1]	<-	R5(C)[65..255], CC:90	{}
+0001 (  46)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 10
+		==> 11
+L10: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  47)		BINOP1	R3(I)[-64..26]	<-	R3(IF)[0..90], CI:-64	{}
+0001 (  46)		JUMP		<-		{}
+		==> 12
+L12: <= D-1: (6)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  59)		LEAI	R2(P)+0 {V(-1 'ABS')} [1116..2054]	<-	R1(P)+0 {V(-1 'ABS')} [1116..1799], R2(IF)[0..255]	{}
+0001 (  59)		STOREI1		<-	R2(P)+0 {V(-1 'ABS')} [1116..2054], R3(CF)[-96..58]	{}
+0002 (  60)		LOADZ1	R3(C)[0..255]	<-	V(4 '')+0 	{S}
+0003 (  60)		STOREI1		<-	R2(PF)+54272 {V(-1 'ABS')} [1116..2054], R3(CF)[0..255]	{}
+0004 (  61)		BINOP1	R4(C)[1..]	<-	R4(CF)[0..], CI:1	{}
+0005 (  43)		JUMP		<-		{}
+		==> 7
+L11: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  48)		RELOP25	R6(B)[0..1]	<-	R5(C)[0..255], CC:97	{}
+0001 (  48)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 17
+		==> 15
+L17: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  48)		RELOP26	R6(B)[0..1]	<-	R5(C)[97..255], CC:122	{}
+0001 (  48)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 14
+		==> 15
+L14: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  49)		BINOP1	R3(I)[-96..26]	<-	R3(IF)[0..122], CI:-96	{}
+0001 (  48)		JUMP		<-		{}
+		==> 12
+L15: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  50)		RELOP25	R6(B)[0..1]	<-	R5(C)[0..255], CC:48	{}
+0001 (  50)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 21
+		==> 23
+L21: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  50)		RELOP26	R6(B)[0..1]	<-	R5(C)[48..255], CC:57	{}
+0001 (  50)		BRANCH		<-	R6(BF)[0..1]	{}
+		==> 12
+		==> 19
+L19: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  52)		RELOP19	R3(B)[0..1]	<-	R5(C)[58..255], CC:58	{}
+0001 (  52)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 22
+		==> 23
+L22: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  53)		CONST	R3(C)[58..58]	<-	CI:58	{}
+0001 (  52)		JUMP		<-		{}
+		==> 12
+L23: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  54)		RELOP19	R3(B)[0..1]	<-	R5(CF)[0..255], CC:47	{}
+0001 (  54)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 25
+		==> 26
+L25: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  55)		CONST	R3(C)[47..47]	<-	CI:47	{}
+0001 (  54)		JUMP		<-		{}
+		==> 12
+L26: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  57)		CONST	R3(C)[32..32]	<-	CI:32	{}
+0001 (  54)		JUMP		<-		{}
+		==> 12
+L9: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  40)		RET		<-		{}
+--------------------------------------------------------------------
+kbhit: C:/projects/programs/oscar64/include/conio.h:79
+$00 R0(L), 
+L0: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/conio.c
+0000 ( 291)		JSR	R0(L)	<-	V(-1 '')+0 	{}
+0001 ( 289)		RETV		<-	R0(CF)	{}
+--------------------------------------------------------------------
+getch: C:/projects/programs/oscar64/include/conio.h:83
+$00 R0(L), $00 R1(B), 
+L0: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/conio.c
+0000 ( 320)		JUMP		<-		{}
+		==> 1
+L1: <= D-1: (2) Head P60 C:/projects/programs/oscar64/include/conio.c
+0000 ( 320)		JSR	R0(L)	<-	V(-1 '')+0 	{}
+0001 ( 323)		BRANCH		<-	R0(C)	{}
+		==> 2
+		==> 1
+L2: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/conio.c
+0000 ( 248)		RELOP19	R1(B)[0..1]	<-	R0(C), CC:13	{}
+0001 ( 248)		BRANCH		<-	R1(BF)[0..1]	{}
+		==> 7
+		==> 8
+L7: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/conio.c
+0000 ( 325)		RETV		<-	CC:10	{}
+L8: <= D-1: (1)  P-1 C:/projects/programs/oscar64/include/conio.c
+0000 ( 325)		RETV		<-	R0(CF)	{}
+--------------------------------------------------------------------
+reveal_flood: C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c:114
+$00 R0(I), $00 R1(I), $00 R2(I), $00 R3(I), $00 R4(I), $00 R5(P), $00 R6(C), $01 R7(C), $02 R8(C), $00 R9(C), 
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 119)		LOADZ1	R2(C)[0..9]	<-	V(1 '')+0 	{S}
+0001 (  33)		CONV37	R0(I)[0..9]	<-	R2(C)[0..9]	{S}
+0002 (  33)		BINOP3	R0(I)[0..90]	<-	R0(IF)[0..9], CI:10	{S}
+0003 ( 119)		LOADZ1	R3(C)[0..99]	<-	V(0 '')+0 	{S}
+0004 (  33)		CONV37	R1(I)[0..99]	<-	R3(C)[0..99]	{S}
+0005 (  33)		BINOP1	R0(I)[0..99]	<-	R1(IF)[0..99], R0(IF)[0..90]	{S}
+0006 ( 120)		LEAG	R0(P)[0..99]	<-	V(13 'state' A)+0 , R0(IF)[0..99]	{S}
+0007 ( 120)		LOADI1	R1(C)[0..255]	<-	R0(P)+0 {V(13 'state' A)} [0..99]	{}
+0008 ( 120)		BRANCH		<-	R1(CF)[0..255]	{}
+		==> 3
+		==> 5
+L3: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 120)		RET		<-		{}
+L5: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 121)		STOREI1		<-	R0(PF)+0 {V(13 'state' A)} [0..99], CC:1	{}
+0001 ( 122)		STOREG1		<-	V(43 'stack_x' A)+0 , R3(CF)[0..99]	{}
+0002 ( 123)		STOREG1		<-	V(44 'stack_y' A)+0 , R2(CF)[0..9]	{}
+0003 ( 124)		CONST	R6(C)[1..1]	<-	CI:1	{}
+0004 ( 125)		JUMP		<-		{}
+		==> 7
+L7: <= D-1: (3) Head P298 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 125)		RELOP27	R0(B)[0..1]	<-	R6(C)[0..100], CC:0	{}
+0001 ( 125)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 8
+		==> 3
+L8: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 127)		BINOP1	R6(C)[0..99]	<-	R6(CF)[1..100], CI:-1	{}
+0001 ( 128)		CONV37	R0(I)[0..99]	<-	R6(C)[0..99]	{}
+0002 ( 129)		LEAG	R1(P)[0..99]	<-	V(44 'stack_y' A)+0 , R0(I)[0..99]	{}
+0003 ( 129)		LOADI1	R1(C)[0..9]	<-	R1(PF)+0 {V(44 'stack_y' A)} [0..99]	{}
+0004 (  33)		CONV37	R1(I)[0..9]	<-	R1(CF)[0..9]	{}
+0005 (  33)		BINOP3	R2(I)[0..90]	<-	R1(I)[0..9], CI:10	{}
+0006 ( 128)		LEAG	R0(P)[0..99]	<-	V(43 'stack_x' A)+0 , R0(IF)[0..99]	{}
+0007 ( 128)		LOADI1	R0(C)[0..99]	<-	R0(PF)+0 {V(43 'stack_x' A)} [0..99]	{}
+0008 (  33)		CONV37	R0(I)[0..99]	<-	R0(CF)[0..99]	{}
+0009 (  33)		BINOP1	R2(I)[0..99]	<-	R0(I)[0..99], R2(IF)[0..90]	{}
+000a ( 130)		LEAG	R2(P)[0..99]	<-	V(14 'adj' A)+0 , R2(IF)[0..99]	{}
+000b ( 130)		LOADI1	R2(C)[0..255]	<-	R2(PF)+0 {V(14 'adj' A)} [0..99]	{}
+000c ( 130)		BRANCH		<-	R2(CF)[0..255]	{}
+		==> 7
+		==> 12
+L12: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 131)		CONST	R7(C)[-1..-1]	<-	CI:-1	{}
+0001 ( 132)		JUMP		<-		{}
+		==> 17
+L17: <= D-1: (2) Head P297 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 132)		CONST	R8(C)[-1..-1]	<-	CI:-1	{}
+0001 ( 134)		CONV40	R2(I)[-1..1]	<-	R7(C)[-1..1]	{I}
+0002 ( 134)		BINOP1	R2(I)[-1..10]	<-	R2(IF)[-1..1], R1(I)[0..9]	{I}
+0003 ( 135)		RELOP28	R3(B)[0..1]	<-	R2(C)[-1..10], CC:10	{I}
+0004 ( 135)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 21
+		==> 18
+L21: <= D-1: (2) Head P296 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 133)		CONV40	R3(I)[-1..1]	<-	R8(C)[-1..1]	{}
+0001 ( 133)		BINOP1	R3(I)[-1..100]	<-	R3(IF)[-1..1], R0(I)[0..99]	{}
+0002 ( 135)		RELOP28	R4(B)[0..1]	<-	R3(C)[-1..100], CC:10	{}
+0003 ( 135)		BRANCH		<-	R4(BF)[0..1]	{}
+		==> 28
+		==> 20
+L28: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 (  33)		CONV37	R4(I)[0..9]	<-	R2(C)[0..9]	{}
+0001 (  33)		BINOP3	R4(I)[0..90]	<-	R4(IF)[0..9], CI:10	{}
+0002 (  33)		BINOP1	R4(I)[0..99]	<-	R4(IF)[0..90], R3(I)[0..9]	{}
+0003 ( 137)		LEAG	R5(P)[0..99]	<-	V(13 'state' A)+0 , R4(I)[0..99]	{}
+0004 ( 137)		LOADI1	R9(C)[0..255]	<-	R5(P)+0 {V(13 'state' A)} [0..99]	{}
+0005 ( 137)		BRANCH		<-	R9(CF)[0..255]	{}
+		==> 20
+		==> 35
+L20: <= D-1: (5)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 132)		BINOP1	R8(C)[0..]	<-	R8(CF)[-1..1], CI:1	{}
+0001 ( 132)		RELOP26	R3(B)[0..1]	<-	R8(C)[0..2], CC:1	{}
+0002 ( 132)		BRANCH		<-	R3(BF)[0..1]	{}
+		==> 21
+		==> 18
+L18: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 131)		BINOP1	R7(C)[0..]	<-	R7(CF)[-1..1], CI:1	{}
+0001 ( 131)		RELOP26	R2(B)[0..1]	<-	R7(C)[0..2], CC:1	{}
+0002 ( 131)		BRANCH		<-	R2(BF)[0..1]	{}
+		==> 17
+		==> 7
+L35: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 137)		LEAG	R4(P)[0..99]	<-	V(12 'mine' A)+0 , R4(IF)[0..99]	{}
+0001 ( 137)		LOADI1	R4(C)[0..255]	<-	R4(PF)+0 {V(12 'mine' A)} [0..99]	{}
+0002 ( 137)		BRANCH		<-	R4(CF)[0..255]	{}
+		==> 20
+		==> 32
+L32: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 138)		STOREI1		<-	R5(PF)+0 {V(13 'state' A)} [0..99], CC:1	{}
+0001 ( 139)		RELOP28	R4(B)[0..1]	<-	R6(C)[0..100], CC:100	{}
+0002 ( 139)		BRANCH		<-	R4(BF)[0..1]	{}
+		==> 36
+		==> 20
+L36: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 139)		CONV37	R4(I)[0..99]	<-	R6(C)[0..99]	{}
+0001 ( 140)		LEAG	R5(P)[0..99]	<-	V(43 'stack_x' A)+0 , R4(I)[0..99]	{}
+0002 ( 140)		STOREI1		<-	R5(PF)+0 {V(43 'stack_x' A)} [0..99], R3(CF)[0..9]	{}
+0003 ( 141)		LEAG	R3(P)[0..99]	<-	V(44 'stack_y' A)+0 , R4(IF)[0..99]	{}
+0004 ( 141)		STOREI1		<-	R3(PF)+0 {V(44 'stack_y' A)} [0..99], R2(C)[0..9]	{}
+0005 ( 142)		BINOP1	R6(C)[1..100]	<-	R6(CF)[0..99], CI:1	{}
+0006 ( 132)		JUMP		<-		{}
+		==> 20
+--------------------------------------------------------------------
+check_win: C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c:150
+$00 R0(I), $00 R1(P), $00 R2(C), $00 R3(C), 
+L0: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 151)		CONST	R2(C)[0..0]	<-	CI:0	{}
+0001 ( 152)		CONST	R3(C)[0..0]	<-	CI:0	{}
+0002 ( 153)		JUMP		<-		{}
+		==> 2
+L2: <= D-1: (2) Head P71 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 153)		CONV37	R0(I)[0..99]	<-	R3(C)[0..99]	{}
+0001 ( 153)		LEAG	R1(P)[0..99]	<-	V(12 'mine' A)+0 , R0(I)[0..99]	{}
+0002 ( 153)		LOADI1	R1(C)[0..255]	<-	R1(PF)+0 {V(12 'mine' A)} [0..99]	{}
+0003 ( 153)		BRANCH		<-	R1(CF)[0..255]	{}
+		==> 1
+		==> 8
+L1: <= D-1: (3)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 152)		BINOP1	R3(C)[1..100]	<-	R3(CF)[0..99], CI:1	{}
+0001 ( 152)		RELOP28	R0(B)[0..1]	<-	R3(C)[1..100], CC:100	{}
+0002 ( 152)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 2
+		==> 4
+L4: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 157)		BRANCH		<-	R2(CF)[0..]	{}
+		==> 11
+		==> 9
+L11: <= D-1: (2)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 161)		RET		<-		{}
+L9: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 158)		STOREG1		<-	V(18 'won')+0 , CC:1	{}
+0001 ( 159)		STOREG1		<-	V(17 'game_over')+0 , CC:1	{}
+0002 ( 157)		JUMP		<-		{}
+		==> 11
+L8: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 153)		LEAG	R0(P)[0..99]	<-	V(13 'state' A)+0 , R0(IF)[0..99]	{}
+0001 ( 153)		LOADI1	R0(C)[0..255]	<-	R0(PF)+0 {V(13 'state' A)} [0..99]	{}
+0002 ( 153)		RELOP20	R0(B)[0..1]	<-	R0(CF)[0..255], CC:1	{}
+0003 ( 153)		BRANCH		<-	R0(BF)[0..1]	{}
+		==> 5
+		==> 1
+L5: <= D-1: (1)  P-1 C:/projects/c64-dev/minesweeper-dev/minesweeper/minesweeper.c
+0000 ( 154)		BINOP1	R2(C)[1..]	<-	R2(CF)[0..], CI:1	{}
+0001 ( 152)		JUMP		<-		{}
+		==> 1
